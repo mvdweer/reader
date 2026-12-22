@@ -1,0 +1,114 @@
+{
+  "checkedAt": "2026-12-21T22:33:55+01:00",
+  "checkNote": "De bronnen zijn gecontroleerd. De selectie bevat de recentste gevonden relevante publicaties, aangevuld met achtergrondartikelen.",
+  "articles": [
+    {
+      "id": "vh-bekostiging-20261218",
+      "category": "hbo",
+      "title": "Hogescholen vragen om stabiele, voorspelbare financiering",
+      "originalTitle": "Vereniging Hogescholen wil stabiele financiering bij herziening bekostiging",
+      "summary": "Bij de herziening van de bekostiging wil de Vereniging Hogescholen financiële zekerheid behouden. De vereniging waarschuwt voor grote verschuivingen tussen instellingen en benadrukt de toegankelijkheid van onderwijs en praktijkgericht onderzoek in alle regio’s.",
+      "source": "Vereniging Hogescholen",
+      "url": "https://www.vereniginghogescholen.nl/actueel/actualiteiten/vereniging-hogescholen-wil-stabiele-financiering-bij-herziening-bekostiging",
+      "published": "2026-12-18",
+      "type": "Nieuws",
+      "language": "nl"
+    },
+    {
+      "id": "surf-edugenai-20261217",
+      "category": "ai",
+      "title": "eduGenAI blijft langer in pilot; AI-hub gaat in januari live",
+      "originalTitle": "Update SURF AI: eduGenAI langer in pilotfase, AI-hub live in januari",
+      "summary": "SURF meldt dat de AI-hub op 1 januari 2027 beschikbaar komt. De volledige livegang van eduGenAI is voorzien voor 1 maart. De verlenging moet ruimte geven om de verwerking van gevoelige gegevens en de webzoekfunctie zorgvuldig in te richten.",
+      "source": "SURF",
+      "url": "https://www.surf.nl/nieuws/update-surf-ai-edugenai-langer-in-pilotfase-ai-hub-live-in-januari",
+      "published": "2026-12-17",
+      "type": "Nieuws",
+      "language": "nl"
+    },
+    {
+      "id": "zettel-strain-20261218",
+      "category": "zettelkasten",
+      "title": "Goede notities schrijven mag moeite kosten",
+      "originalTitle": "You Cannot Avoid the Strain When You Want Good Notes",
+      "summary": "Sascha betoogt dat de inspanning van het formuleren een wezenlijk onderdeel is van leren. Een Zettel moet een idee uitwerken, in plaats van er alleen naar te verwijzen. Zijn pleidooi: besteed aandacht aan het denken tijdens het schrijven.",
+      "source": "Zettelkasten.de",
+      "url": "https://zettelkasten.de/posts/strain-of-writing-good-notes/",
+      "published": "2026-12-18",
+      "type": "Essay",
+      "language": "en"
+    },
+    {
+      "id": "vh-opleiding-20261217",
+      "category": "hbo",
+      "title": "Een gezamenlijk fundament voor de opleiding van docenten",
+      "originalTitle": "Stevig fundament voor de opleiding en ontwikkeling van docenten van vandaag en morgen (titel geparafraseerd)",
+      "summary": "Nieuwe landelijke kennisbases voor de pabo en een gezamenlijke praktijkbeoordeling moeten duidelijker maken wat startende docenten kennen en kunnen. De Vereniging Hogescholen beschrijft ook de plannen voor blijvende professionalisering tijdens de loopbaan.",
+      "source": "Vereniging Hogescholen",
+      "url": "https://www.vereniginghogescholen.nl/actueel/actualiteiten/stevig-fundament-voor-de-opleiding-en-ontwikkeling-van-leraren-van-vandaag-en-morgen",
+      "published": "2026-12-17",
+      "type": "Nieuws",
+      "language": "nl"
+    },
+    {
+      "id": "educause-sovereignty-20261217",
+      "category": "ai",
+      "title": "Wie houdt de regie over AI op de campus?",
+      "originalTitle": "Campus AI Sovereignty: The Tier Colleges and Universities Should Own",
+      "summary": "Luke Sheneman pleit voor een AI-strategie met vier lagen: individuele accounts, instellingslicenties, eigen infrastructuur en lokale modellen. Zijn analyse legt de nadruk op zeggenschap over kosten, gegevens en de beschikbaarheid van modellen.",
+      "source": "EDUCAUSE Review",
+      "url": "https://er.educause.edu/articles/2026/12/campus-ai-sovereignty-the-tier-colleges-and-universities-should-own",
+      "published": "2026-12-17",
+      "type": "Analyse",
+      "language": "en"
+    },
+    {
+      "id": "educause-expertise-20261215",
+      "category": "ai",
+      "title": "Hoe ontstaat expertise als AI het beginnerswerk overneemt?",
+      "originalTitle": "If AI Does the Novice Work, Who Becomes the Expert?",
+      "summary": "Todd Houston onderzoekt welke oefening studenten nodig hebben om professioneel te leren oordelen. Hij pleit voor opdrachten waarin studenten eerst zelfstandig redeneren en daarna AI gebruiken om hun afwegingen te verbreden en kritisch te toetsen.",
+      "source": "EDUCAUSE Review",
+      "url": "https://er.educause.edu/articles/2026/12/if-ai-does-the-novice-work-who-becomes-the-expert",
+      "published": "2026-12-15",
+      "type": "Analyse",
+      "language": "en"
+    },
+    {
+      "id": "vh-cao-20261127",
+      "category": "hbo",
+      "title": "Cao-hbo 2027 is definitief vastgesteld",
+      "originalTitle": "Cao-hbo 2027 is nu definitief",
+      "summary": "De werkgevers en vakbonden hebben de cao voor 2027 goedgekeurd. De afspraken omvatten een salarisverhoging van 3,5 procent per 1 maart, een eenmalige uitkering in februari en aanvullende regelingen voor ouderschapsverlof en professionalisering.",
+      "source": "Vereniging Hogescholen",
+      "url": "https://www.vereniginghogescholen.nl/actueel/actualiteiten/cao-hbo-2027-is-nu-definitief",
+      "published": "2026-11-27",
+      "type": "Nieuws",
+      "language": "nl"
+    },
+    {
+      "id": "zettel-book-20261110",
+      "category": "zettelkasten",
+      "title": "Een samenhangende praktijk voor verdiepend kenniswerk",
+      "originalTitle": "Next Book: The Deep Knowledge Work Practice",
+      "summary": "In de aankondiging van zijn volgende boek beschrijft Sascha hoe lezen, denken, schrijven en notities maken samen een dagelijkse praktijk kunnen vormen. De nadruk ligt op aandacht en gewoonten, naast de techniek van de Zettelkasten.",
+      "source": "Zettelkasten.de",
+      "url": "https://zettelkasten.de/posts/deep-knowledge-work-practice-book/",
+      "published": "2026-11-10",
+      "type": "Aankondiging",
+      "language": "en"
+    },
+    {
+      "id": "zettel-highlighting-20261103",
+      "category": "zettelkasten",
+      "title": "Van markering naar een gedachte in je eigen woorden",
+      "originalTitle": "How to Get What You Want From Highlighting",
+      "summary": "Markeringen bewaren is volgens Sascha nog geen kennis opbouwen. Hij beschrijft hoe je een gemarkeerde passage als aanleiding gebruikt om zelf te schrijven en het idee te verbinden met wat je al weet.",
+      "source": "Zettelkasten.de",
+      "url": "https://zettelkasten.de/posts/get-what-you-want-from-highlighting/",
+      "published": "2026-11-03",
+      "type": "Praktijk",
+      "language": "en"
+    }
+  ]
+}
