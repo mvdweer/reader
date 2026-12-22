@@ -27,15 +27,17 @@ webruimte geverifieerd. De eerdere GitHub Pages-site is niet het doeladres.
 2. Gebruik een apart FTP-account voor de Reader-map. Bevestig de beginmap van
    dit account afzonderlijk van de documentmap. Kopieer het wachtwoord nooit
    naar code of chat; voer het rechtstreeks in GitHub Actions Secrets in.
-3. Voeg bij **Settings → Secrets and variables → Actions** deze instellingen toe:
+3. De secrets `FTP_USERNAME` en `FTP_PASSWORD` en de variable `DEPLOY_ENABLED=true`
+   staan al in GitHub. Hergebruik het bestaande account als de mapbeperking klopt.
+   Voeg de ontbrekende server- en mapinstellingen toe bij **Settings → Secrets and variables → Actions** deze instellingen toe:
 
 | Soort | Naam | Waarde |
 | --- | --- | --- |
 | Variable | `ANTAGONIST_FTP_HOST` | Het bevestigde `s…webhostingserver.nl`-adres |
 | Variable | `ANTAGONIST_FTP_DIR` | De bevestigde documentmap, relatief aan de FTP-beginmap |
-| Secret | `ANTAGONIST_FTP_USER` | De gebruikersnaam van het aparte FTP-account |
-| Secret | `ANTAGONIST_FTP_PASSWORD` | Het wachtwoord van dat account |
-| Variable | `ANTAGONIST_DEPLOY_ENABLED` | Pas `true` nadat de instellingen zijn gecontroleerd |
+| Secret | `FTP_USERNAME` | De gebruikersnaam van het aparte FTP-account |
+| Secret | `FTP_PASSWORD` | Het wachtwoord van dat account |
+| Variable | `DEPLOY_ENABLED` | Staat al op `true`; publicatie vereist ook beide bevestigde server-/mapvariabelen |
 
 4. Start **Actions → Reader controleren en publiceren → Run workflow** op `main`.
    Controleer het logboek en daarna het doeladres. Het script gebruikt FTPES
