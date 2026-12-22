@@ -18,9 +18,16 @@ na inhoudelijke broncontrole. Houd de lokale `reader-site/index.html` ook actuee
 
 ## Antagonist eenmalig koppelen
 
-Status: de publicatieroute is voorbereid; server, FTP-beginmap en documentmap
-moeten nog in Antagonist worden bevestigd. Er is nog geen publicatie op de eigen
-webruimte geverifieerd. De eerdere GitHub Pages-site is niet het doeladres.
+Status: de website is op 22 december 2026 gepubliceerd op de eigen
+Antagonist-webruimte. De workflow heeft de live HTTPS-homepage byte voor byte
+vergeleken met de gebouwde index.html. De pagina is daarna ook in de browser
+gecontroleerd. De eerdere GitHub Pages-site is niet het doeladres.
+
+De hostinginstellingen zijn gecontroleerd en in GitHub ingesteld. Automatische
+publicatie vanaf `main` is actief. Concrete server- en FTP-mapgegevens staan niet
+in deze openbare handleiding.
+
+[Eerste geslaagde publicatie](https://github.com/mvdweer/reader/actions/runs/51018050162).
 
 1. Controleer in DirectAdmin de documentmap van `reader.maschavandeweer.nl` en
    of DNS en HTTPS dit subdomein naar de Antagonist-webruimte leiden.
@@ -33,8 +40,8 @@ webruimte geverifieerd. De eerdere GitHub Pages-site is niet het doeladres.
 
 | Soort | Naam | Waarde |
 | --- | --- | --- |
-| Variable | `ANTAGONIST_FTP_HOST` | Het bevestigde `s…webhostingserver.nl`-adres |
-| Variable | `ANTAGONIST_FTP_DIR` | De bevestigde documentmap, relatief aan de FTP-beginmap |
+| Variable | `ANTAGONIST_FTP_HOST` | Het bevestigde serveradres (ingesteld in GitHub) |
+| Variable | `ANTAGONIST_FTP_DIR` | De gecontroleerde doelmap binnen het FTP-account (ingesteld in GitHub) |
 | Secret | `FTP_USERNAME` | De gebruikersnaam van het aparte FTP-account |
 | Secret | `FTP_PASSWORD` | Het wachtwoord van dat account |
 | Variable | `DEPLOY_ENABLED` | Staat al op `true`; publicatie vereist ook beide bevestigde server-/mapvariabelen |
