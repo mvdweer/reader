@@ -1,0 +1,48 @@
+const fs=require('node:fs');
+const vm=require('node:vm');
+const assert=require('node:assert/strict');
+const html=fs.readFileSync(process.argv[2],'utf8');
+const edition=JSON.parse(html.match(/<script id="edition-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+const script=html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
+function setup(initial={}){
+ const store=new Map(Object.entries(initial));
+ const nodes=new Map();
+ function node(id){if(!nodes.has(id)) nodes.set(id,{textContent:'',innerHTML:'',value:'',hidden:false,dataset:{},attrs:{},events:{},setAttribute(k,v){this.attrs[k]=v},addEventListener(k,f){this.events[k]=f},focus(){},scrollIntoView(){}});return nodes.get(id)}
+ node('edition-data').textContent=JSON.stringify(edition);
+ const filters=['all','hbo','ai','zettelkasten'].map(k=>{const n=node('filter-'+k);n.dataset.filter=k;return n});
+ const doc={documentElement:{dataset:{}},getElementById:node,querySelectorAll(q){return q==='[data-filter]'?filters:[]}};
+ const c=vm.createContext({document:doc,localStorage:{getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v)},matchMedia:()=>({matches:false}),URL,Intl,Date,setTimeout:()=>0,clearTimeout(){}});
+ vm.runInContext(script,c);
+ return {c,node,store,run:code=>vm.runInContext(code,c)};
+}
+const t=setup();
+const countLabel=n=>n+(n===1?' artikel':' artikelen')+' · nieuwste eerst';
+assert.equal(t.node('result-count').textContent,countLabel(edition.articles.length));
+assert.equal((t.node('articles').innerHTML.match(/<article /g)||[]).length,edition.articles.length);
+t.run("state.category='ai';render()");
+assert.equal(t.node('result-count').textContent,countLabel(edition.articles.filter(a=>a.category==='ai').length));
+t.run("edition.articles[0].summary += ' ZOEKPROEF-731';state.category='all';state.query='zoekproef-731';render()");
+assert.equal(t.node('result-count').textContent,'1 artikel · nieuwste eerst');
+t.run("state.query='GEEN-TREFFERS-123';render()");
+assert.match(t.node('articles').innerHTML,/Geen artikelen gevonden/);
+t.run("state.query='';render()");
+const first=edition.articles[0];
+t.node('articles').events.click({target:{closest:s=>s==='[data-save]'?{dataset:{save:first.id}}:null}});
+assert.equal(JSON.parse(t.store.get('reader-saved-v1')).length,1);
+t.run("edition.articles=edition.articles.filter(a=>a.id!=='"+first.id+"');state.savedOnly=true;render()");
+assert.equal(t.node('result-count').textContent,'1 artikel · nieuwste eerst');
+assert.ok(t.node('articles').innerHTML.includes(first.title));
+t.node('articles').events.click({target:{closest:s=>s==='[data-save]'?{dataset:{save:first.id}}:null}});
+assert.equal(JSON.parse(t.store.get('reader-saved-v1')).length,0);
+assert.match(t.node('articles').innerHTML,/Een plek voor wat je wilt onthouden/);
+t.node('theme-toggle').events.click();
+assert.equal(t.run('document.documentElement.dataset.theme'),'dark');
+assert.equal(t.run("escapeHTML('<img onerror=alert(1)>')"),'&lt;img onerror=alert(1)&gt;');
+assert.equal(t.run("safeURL('javascript:alert(1)')"),'#');
+const bad=setup({'reader-saved-v1':'malformed'});
+assert.equal(bad.node('saved-count').textContent,0);
+const lost=setup();
+lost.run("localStorage.setItem=()=>{throw new Error('blocked')}");
+lost.node('articles').events.click({target:{closest:s=>s==='[data-save]'?{dataset:{save:first.id}}:null}});
+assert.match(lost.node('toast').textContent,/zolang de pagina open blijft/);
+console.log('Passed: initial rendering, category/search filters, empty results, save/remove, retained saved articles, dark theme, malformed/blocked storage, HTML escaping and URL validation.');

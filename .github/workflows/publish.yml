@@ -1,0 +1,43 @@
+name: Reader controleren en publiceren
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reader-publicatie-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  reader:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Broncode ophalen
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Artikelen valideren en pagina bouwen
+        run: python3 scripts/build.py
+      - name: Filters en bewaarfuncties controleren
+        run: node scripts/verify.cjs index.html
+      - name: Publicatiescript controleren
+        run: python3 -m unittest discover -s scripts -p 'test_deploy.py' -v
+      - name: Status van de hostingkoppeling
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.ANTAGONIST_DEPLOY_ENABLED != 'true'
+        run: |
+          echo '::notice::De controles zijn geslaagd. Publicatie wacht op de bevestigde Antagonist-instellingen.'
+          echo 'De controles zijn geslaagd. Er is niets naar Antagonist geüpload: de hostingkoppeling is nog niet ingeschakeld.' >> "$GITHUB_STEP_SUMMARY"
+      - name: Naar Antagonist publiceren en live pagina vergelijken
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.ANTAGONIST_DEPLOY_ENABLED == 'true'
+        env:
+          ANTAGONIST_FTP_HOST: ${{ vars.ANTAGONIST_FTP_HOST }}
+          ANTAGONIST_FTP_DIR: ${{ vars.ANTAGONIST_FTP_DIR }}
+          ANTAGONIST_FTP_USER: ${{ secrets.ANTAGONIST_FTP_USER }}
+          ANTAGONIST_FTP_PASSWORD: ${{ secrets.ANTAGONIST_FTP_PASSWORD }}
+        run: python3 scripts/deploy.py

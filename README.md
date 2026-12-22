@@ -1,0 +1,62 @@
+# Reader
+
+Nederlandse leesselectie over Nederlands hbo, AI en hoger onderwijs, en Zettelkasten.
+Doeladres: https://reader.maschavandeweer.nl/ op de eigen webruimte bij Antagonist.
+GitHub bewaart de broncode: https://github.com/mvdweer/reader.
+
+## Bouwen en controleren
+
+```sh
+python3 scripts/build.py
+node scripts/verify.cjs index.html
+python3 -m unittest discover -s scripts -p 'test_deploy.py' -v
+```
+
+De website is zelfstandig: alleen de gebouwde `index.html` hoeft naar de webserver.
+Bouwen of publiceren wijzigt de controledatum niet. Werk `checkedAt` alleen bij
+na inhoudelijke broncontrole. Houd de lokale `reader-site/index.html` ook actueel.
+
+## Antagonist eenmalig koppelen
+
+Status: de publicatieroute is voorbereid; server, FTP-beginmap en documentmap
+moeten nog in Antagonist worden bevestigd. Er is nog geen publicatie op de eigen
+webruimte geverifieerd. De eerdere GitHub Pages-site is niet het doeladres.
+
+1. Controleer in DirectAdmin de documentmap van `reader.maschavandeweer.nl` en
+   of DNS en HTTPS dit subdomein naar de Antagonist-webruimte leiden.
+2. Gebruik een apart FTP-account voor de Reader-map. Bevestig de beginmap van
+   dit account afzonderlijk van de documentmap. Kopieer het wachtwoord nooit
+   naar code of chat; voer het rechtstreeks in GitHub Actions Secrets in.
+3. Voeg bij **Settings → Secrets and variables → Actions** deze instellingen toe:
+
+| Soort | Naam | Waarde |
+| --- | --- | --- |
+| Variable | `ANTAGONIST_FTP_HOST` | Het bevestigde `s…webhostingserver.nl`-adres |
+| Variable | `ANTAGONIST_FTP_DIR` | De bevestigde documentmap, relatief aan de FTP-beginmap |
+| Secret | `ANTAGONIST_FTP_USER` | De gebruikersnaam van het aparte FTP-account |
+| Secret | `ANTAGONIST_FTP_PASSWORD` | Het wachtwoord van dat account |
+| Variable | `ANTAGONIST_DEPLOY_ENABLED` | Pas `true` nadat de instellingen zijn gecontroleerd |
+
+4. Start **Actions → Reader controleren en publiceren → Run workflow** op `main`.
+   Controleer het logboek en daarna het doeladres. Het script gebruikt FTPES
+   op poort 21, controleert TLS-certificaten en uploadt alleen `index.html`.
+   Eerst bewijst een tijdelijk controlebestand dat de FTP-map overeenkomt met
+   de HTTPS-documentmap. Er worden geen andere websitebestanden verwijderd.
+   Na upload moeten de bytes van de publieke homepage overeenkomen.
+
+## Bijwerken en herstellen
+
+Haal vóór eigen wijzigingen de nieuwste `main` op (`git pull --ff-only` in een
+reguliere clone), bekijk de wijzigingen en bouw en controleer de pagina.
+Commit en push naar `main`; volg daarna de workflow bij **Actions**.
+Pull requests voeren controles uit zonder FTP-geheimen of live publicatie.
+Een groene controle met uitgeschakelde hostingkoppeling betekent niet dat de site
+is gepubliceerd. Herstel een eerdere versie bij voorkeur met `git revert` van de
+inhoudelijke wijziging en een nieuwe gecontroleerde publicatie.
+
+## Bronnen
+
+- [Antagonist FTPES-instellingen](https://help.antagonist.nl/hc/nl/articles/8524008537489-Welke-instellingen-heb-ik-nodig-voor-FTP)
+- [Apart FTP-account en beginmap](https://help.antagonist.nl/hc/nl/articles/8524068350865-Hoe-kan-ik-FTP-accounts-aanmaken)
+- [Het actuele servernummer opzoeken](https://help.antagonist.nl/hc/nl/articles/8523795417105-Op-welke-server-zit-ik)
+- [GitHub Actions Secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
