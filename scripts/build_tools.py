@@ -37,6 +37,20 @@ def build_tools():
                 assert date.fromisoformat(update["date"]) <= checked
             label = update.get("date") or "Releasedatum niet vermeld"
             updates.append('<article class="update ' + kind + '" data-kind="' + kind + '"><p class="meta"><span class="tag">' + KINDS[kind] + '</span> ' + escape(label) + ' · ' + escape(update["version"]) + '</p><h3>' + escape(update["title"]) + '</h3><p>' + escape(update["text"]) + '</p><p class="try"><strong>Wat kun je ermee?</strong> ' + escape(update["action"]) + '</p>' + refs(update) + '</article>')
+        history = []
+        start, end = date.fromisoformat(tool["coverageStart"]), date.fromisoformat(tool["coverageEnd"])
+        for year in sorted({item["year"] for item in tool["history"]}, reverse=True):
+            rows = []
+            entries = [item for item in tool["history"] if item["year"] == year]
+            for item in sorted(entries, key=lambda x: x.get("date") or "", reverse=True):
+                assert item["sources"] and item["kind"] in KINDS
+                if item.get("date"):
+                    released = date.fromisoformat(item["date"])
+                    assert start <= released <= end <= checked
+                    assert released.year == year
+                when = item.get("date") or "Datum niet vermeld"
+                rows.append('<tr><td class="history-when">' + escape(when) + '<br>' + escape(item["version"]) + '</td><th scope="row"><span class="history-topic">' + escape(item["topic"]) + ' · ' + KINDS[item["kind"]] + '</span>' + escape(item["title"]) + '</th><td>' + escape(item["text"]) + '<p class="history-action"><strong>Voor jouw gebruik:</strong> ' + escape(item["action"]) + '</p></td><td>' + " · ".join(link(s) for s in item["sources"]) + '</td></tr>')
+            history.append('<details class="year"' + (' open' if year == max(x["year"] for x in tool["history"]) else '') + '><summary>' + str(year) + ' <span>' + str(len(entries)) + ' veranderingen</span></summary><div class="table-wrap" tabindex="0" role="region" aria-label="Terugblik ' + str(year) + ', horizontaal scrollbaar"><table><caption>Belangrijke veranderingen in ' + str(year) + '</caption><thead><tr><th scope="col">Datum & versie</th><th scope="col">Verandering</th><th scope="col">Betekenis voor je gebruik</th><th scope="col">Bron</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table></div></details>')
         features = []
         for f in tool["features"]:
             assert f["sources"]
@@ -49,7 +63,7 @@ def build_tools():
             lesson_id = slug + '-' + lesson["id"]
             lessons.append('<details class="lesson" id="' + escape(lesson_id, quote=True) + '"' + (' open' if n == 1 else '') + '><summary><span class="lesson-number">' + str(n) + '</span><span>' + escape(lesson["title"]) + '<small>' + escape(lesson["time"]) + ' · ' + escape(lesson["access"]) + '</small></span></summary><div class="lesson-body"><p>' + escape(lesson["intro"]) + '</p><ol>' + ''.join('<li>' + escape(s) + '</li>' for s in lesson["steps"]) + '</ol><div class="exercise"><strong>Probeer het zelf</strong><p>' + escape(lesson["exercise"]) + '</p><p><strong>Klaar als:</strong> ' + escape(lesson["result"]) + '</p></div>' + refs(lesson) + '<label class="complete" hidden><input type="checkbox" data-lesson="' + escape(lesson["id"], quote=True) + '"> Deze oefening heb ik gedaan</label></div></details>')
         nav = '<a href="index.html">Leesselectie</a>' + ''.join('<a href="' + s + '.html"' + (' aria-current="page"' if slug == s else '') + '>' + escape(data[s]["name"]) + '</a>' for s in TOOLS)
-        replacements = {"SLUG": slug, "NAME": escape(tool["name"]), "INTRO": escape(tool["intro"]), "START": escape(tool["start"]), "CHECKED": checked.strftime('%d-%m-%Y'), "CHECK_NOTE": escape(tool["checkNote"]), "NAV": nav, "UPDATES": ''.join(updates), "FEATURES": ''.join(features), "LESSONS": ''.join(lessons), "SOURCES": ''.join('<li>' + link(s) + '</li>' for s in sources)}
+        replacements = {"SLUG": slug, "NAME": escape(tool["name"]), "INTRO": escape(tool["intro"]), "START": escape(tool["start"]), "CHECKED": checked.strftime('%d-%m-%Y'), "CHECK_NOTE": escape(tool["checkNote"]), "NAV": nav, "UPDATES": ''.join(updates), "HISTORY": ''.join(history), "FEATURES": ''.join(features), "LESSONS": ''.join(lessons), "SOURCES": ''.join('<li>' + link(s) + '</li>' for s in sources)}
         page = template
         for name, value in replacements.items():
             page = page.replace('<!-- ' + name + ' -->', value)
