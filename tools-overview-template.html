@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Updates, functieoverzichten en praktische minicursussen voor Obsidian, Readwise en Drafts.">
+<title>Tools & minicursussen | Reader</title>
+<style><!-- STYLES -->
+.overview-hero{max-width:900px}.tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:12px 0 42px}.tool-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:27px;display:flex;flex-direction:column;min-width:0}.tool-card h2 a{text-decoration:none}.tool-card h2 a:hover{text-decoration:underline}.tool-card>p:not(.eyebrow){color:var(--muted);font-size:.94rem}.tool-card .meta{margin-top:auto;padding-top:18px;font-size:.78rem}.tool-links{display:flex;gap:10px 20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px;font-size:.88rem}.overview-note{margin:0 0 48px;background:var(--green-soft);color:var(--green);border-radius:14px;padding:25px 28px}.overview-note p{margin:8px 0}.overview-note h2{font-size:1.55rem}@media(max-width:900px){.tools-grid{grid-template-columns:1fr}.tool-card{padding:24px}.tool-card .meta{padding-top:5px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhoud">Ga naar inhoud</a>
+<header><div class="wrap masthead"><a class="brand" href="index.html">Reader<span>.</span></a><p>LEZEN · DENKEN · DOEN</p><button class="theme" id="theme-toggle" hidden>Wissel weergave</button></div></header>
+<nav class="wrap site-nav" aria-label="Reader pagina’s"><a href="index.html">Leesselectie</a><a href="tools.html" aria-current="page">Tools &amp; minicursussen</a></nav>
+<main class="wrap" id="inhoud">
+<section class="hero overview-hero"><p class="eyebrow">Je gereedschap beter leren kennen</p><h1>Tools &amp;<br>minicursussen</h1><p class="intro">Wat is er echt veranderd, waar zit die verplaatste knop en welke functies gebruik je nog niet? Kies je tool voor overzichtelijke updates en korte oefeningen met je eigen lees- en schrijfwerk.</p></section>
+<div class="tools-grid"><!-- CARDS --></div>
+<aside class="overview-note"><h2>Bijblijven én iets uitproberen</h2><p>Elke tool heeft een terugblik over drie jaar, een functieoverzicht en een minicursus. Updates onderscheiden grote veranderingen, menu’s en bediening, en kleine verbeteringen. De officiële bronnen worden elke zaterdagochtend op nieuwe wijzigingen gecontroleerd.</p><p>Begin met een les die past bij wat je wilt doen. Je kunt oefeningen afvinken; je voortgang blijft bewaard in de browser die je gebruikt.</p></aside>
+</main>
+<footer><div class="wrap footer-inner"><a href="index.html">← Naar je leesselectie</a><span>Minder ruis. Meer om mee te doen.</span></div></footer>
+<script>
+(() => {
+  const root=document.documentElement;
+  try {const theme=JSON.parse(localStorage.getItem('reader-theme-v1'));if(theme==='dark'||theme==='light')root.dataset.theme=theme;}catch{}
+  const button=document.getElementById('theme-toggle');button.hidden=false;
+  button.addEventListener('click',()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('reader-theme-v1',JSON.stringify(root.dataset.theme));}catch{}});
+})();
+</script>
+</body>
+</html>
