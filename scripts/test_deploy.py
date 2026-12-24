@@ -48,7 +48,7 @@ class PublicationTests(unittest.TestCase):
                 deploy.publish()
         self.ftp.rename.assert_not_called()
 
-    def test_only_verified_homepage_is_published_over_tls(self):
+    def test_only_allowlisted_verified_pages_are_published_over_tls(self):
         with patch("deploy.fetch", side_effect=lambda name: self.files[name]), patch("deploy.verify_live") as live:
             deploy.publish()
         context = self.factory.call_args.kwargs["context"]
@@ -57,12 +57,30 @@ class PublicationTests(unittest.TestCase):
         self.ftp.prot_p.assert_called_once()
         self.ftp.connect.assert_called_once_with("s123.webhostingserver.nl", 21)
         self.ftp.cwd.assert_called_once_with("./public_html/")
-        stage, target = self.ftp.rename.call_args.args
-        self.assertEqual(target, "index.html")
-        self.assertEqual(self.files[stage], self.content)
-        self.assertEqual(len(self.files), 2)
-        live.assert_called_once()
+        renames = [call.args for call in self.ftp.rename.call_args_list]
+        self.assertEqual([target for stage, target in renames], list(deploy.PAGES))
+        for stage, target in renames:
+            self.assertEqual(self.files[stage], (deploy.ROOT / target).read_bytes())
+        self.assertEqual(renames[-1][1], "index.html")
+        self.assertEqual(len(self.files), len(deploy.PAGES) + 1)
+        self.assertEqual(live.call_count, len(deploy.PAGES))
         self.assertEqual(live.call_args.args[0], self.content)
+
+    def test_corruption_of_last_staged_page_changes_no_public_page(self):
+        def read(cmd, write):
+            name = cmd[5:]
+            write(b"damaged" if name.endswith("-index.html.tmp") else self.files[name])
+        self.ftp.retrbinary.side_effect = read
+        with patch("deploy.fetch", side_effect=lambda name: self.files[name]):
+            with self.assertRaisesRegex(ValueError, "readback"):
+                deploy.publish()
+        self.ftp.rename.assert_not_called()
+
+    def test_tool_pages_are_checked_at_their_own_https_url(self):
+        content = b"verified tool page"
+        with patch("deploy.fetch", return_value=content) as fetch:
+            deploy.verify_live(content, "token", "drafts.html")
+        fetch.assert_called_once_with("drafts.html?reader_publicatie=token")
 
     def test_different_live_page_is_not_reported_as_success(self):
         with patch("deploy.fetch", return_value=b"another homepage"), patch("deploy.time.sleep"):
