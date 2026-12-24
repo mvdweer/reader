@@ -13,9 +13,12 @@ python3 -m unittest discover -s scripts -p 'test_*.py' -v
 node scripts/verify_tools.cjs
 ```
 
-De website bestaat uit zeven zelfstandige pagina’s: `index.html`, `tools.html`, `obsidian.html`,
-`readwise.html` en `drafts.html`. De build maakt deze uit de templates en JSON.
-De publicatie uploadt uitsluitend deze zeven HTML-bestanden.
+De website bestaat uit tien zelfstandige HTML-pagina’s. De leesselectie staat
+op index.html en het overzicht Minicursussen op tools.html. Elke tool heeft een
+cursuspagina en een aparte updatepagina. Twee oudere gezamenlijke update-URL’s
+blijven bereikbaar als verwijzing naar de eigen updatepagina’s.
+De build maakt alle pagina’s uit templates en tools.json/articles.json.
+De publicatie uploadt uitsluitend de tien expliciet toegestane HTML-bestanden.
 Bouwen of publiceren wijzigt de controledatum niet. Werk `checkedAt` alleen bij
 na inhoudelijke broncontrole. Houd de lokale `reader-site/index.html` ook actueel.
 
@@ -51,7 +54,7 @@ in deze openbare handleiding.
 
 4. Start **Actions → Reader controleren en publiceren → Run workflow** op `main`.
    Controleer het logboek en daarna het doeladres. Het script gebruikt FTPES
-   op poort 21, controleert TLS-certificaten en uploadt alleen de zeven gebouwde HTML-pagina’s.
+   op poort 21, controleert TLS-certificaten en uploadt alleen de tien gebouwde HTML-pagina’s.
    Eerst bewijst een tijdelijk controlebestand dat de FTP-map overeenkomt met
    de HTTPS-documentmap. Er worden geen andere websitebestanden verwijderd.
    Na upload moeten de bytes van de publieke homepage overeenkomen.
@@ -73,29 +76,22 @@ inhoudelijke wijziging en een nieuwe gecontroleerde publicatie.
 - [Het actuele servernummer opzoeken](https://help.antagonist.nl/hc/nl/articles/8523795417105-Op-welke-server-zit-ik)
 - [GitHub Actions Secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
 
-## Tools en minicursussen
+## Minicursussen en updates
 
-`tools.json` bevat de bronverwijzingen, geselecteerde updates, functies en lessen.
-`tools-template.html` en `scripts/build_tools.py` maken de toolpagina’s.
-Het lezen van lessen werkt ook zonder JavaScript. Filters, donkere weergave en
+De minicursussen staan op obsidian.html, readwise.html en drafts.html.
+De aparte updatepagina’s heten obsidian-updates.html, readwise-updates.html en
+drafts-updates.html. Bovenaan komen alleen bij nieuwe relevante wijzigingen
+weekoverzichten met de titel Updates jjjj-mm week weeknummer.
+Daaronder blijven Updates 2026-12 en de bestaande driejaarsbasis ongewijzigd.
+Nieuwe edities staan in weeklyUpdates; de bestaande updates en history zijn vast.
+Zie [TOOLS_UPDATE.md](TOOLS_UPDATE.md) voor de volledige onderhoudsinstructies.
+
+De oefeningen zijn zonder JavaScript leesbaar. Filters, donkere weergave en
 cursusvoortgang werken in de browser. Voortgang blijft op het gebruikte apparaat.
-Zie [TOOLS_UPDATE.md](TOOLS_UPDATE.md) voor de redactionele onderhoudsafspraken.
+De build gebruikt tools-template.html voor cursussen, tool-updates-template.html
+voor updatepagina’s en tools-overview-template.html voor Minicursussen.
 
-Na een wijziging publiceert de bestaande workflow zeven pagina’s. Alle uploads
-worden eerst via FTPS teruggelezen voordat publieke bestandsnamen veranderen;
-de homepage komt als laatste. Daarna worden de zeven HTTPS-pagina’s vergeleken.
-De gegenereerde toolpagina’s hoeven niet afzonderlijk in Git bewaard te worden.
-
-De eerste toolopzet bevat een terugblik van 24 december 2023 tot en met
-24 december 2026, met 42 geselecteerde veranderingen en 18 korte lessen.
-De toolbronnen worden wekelijks op zaterdag gecontroleerd; de artikelselectie
-behoudt woensdag en zaterdag. Historische veranderingen blijven bewaard.
-
-Tools & minicursussen heeft een eigen overzicht op tools.html, naast de
-leesselectie. tools-overview-template.html gebruikt de gedeelde vormgeving van
-tools-template.html; de build vult de toolkaarten en lesaantallen uit tools.json.
-
-De updateoverzichten blijven rechtstreeks bereikbaar vanaf tools.html:
-- tools-updates-drie-jaar.html: historische basis en recente releases.
-- tools-updates-laatste-maand.html: gedateerde wijzigingen in de laatste kalendermaand; ongedateerde releases staan apart.
-Behoud beide overzichten naast de functiepagina’s en minicursussen.
+Publicatie leest alle uploads terug vóór publieke bestandsnamen wijzigen en
+vergelijkt na afloop alle tien HTTPS-pagina’s. De homepage wordt als laatste
+gepubliceerd. Gegenereerde toolpagina’s hoeven niet afzonderlijk in Git bewaard
+te worden. De bestaande workflow en hostinginstellingen blijven van toepassing.
