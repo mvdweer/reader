@@ -1,7 +1,8 @@
 # Toolpagina’s onderhouden
 
-Neem Obsidian, Readwise en Drafts mee bij de bestaande Reader-broncontrole op
-woensdag- en zaterdagochtend in Europe/Amsterdam. Maak geen nieuwe planning.
+Controleer Obsidian, Readwise en Drafts eenmaal per week op zaterdagochtend,
+binnen de bestaande Reader-taak in Europe/Amsterdam. De artikelselectie behoudt
+woensdag en zaterdag. Maak geen nieuwe planning.
 Lees dit bestand samen met de bestaande instructies voor de artikelselectie.
 
 ## Bronnen en selectie
@@ -43,3 +44,15 @@ synchronisatie door ontbrekende computerverbinding niet kon worden uitgevoerd.
 
 De homepage en drie toolpagina’s worden gebouwd en gecontroleerd door dezelfde
 workflow. Geen wijzigingen aan hostingdoel, secrets of planning zijn nodig.
+
+## Historische basis en wekelijkse aanvullingen
+
+De eerste opzet behandelt 24 december 2023 tot en met 24 december 2026.
+tools.json bevat hiervoor history, coverageStart en coverageEnd per tool.
+Bewaar dit als historische basis. Vul nieuwe weken aan in updates met datum of
+versie, categorie, betekenis voor de gebruiker en een officiële bron. Verplaats
+oudere relevante updates later naar history; gooi de driejaarsbasis niet weg.
+Geef wekelijks kort aan welke grote veranderingen, menuwijzigingen en relevante
+reparaties zijn toegevoegd. Meld ook wanneer er geen relevante nieuwe wijzigingen
+zijn. Neem geen toekomstige plannen op als al beschikbare functies.
+
