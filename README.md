@@ -85,3 +85,8 @@ Na een wijziging publiceert de bestaande workflow vier pagina’s. Alle uploads
 worden eerst via FTPS teruggelezen voordat publieke bestandsnamen veranderen;
 de homepage komt als laatste. Daarna worden de vier HTTPS-pagina’s vergeleken.
 De gegenereerde toolpagina’s hoeven niet afzonderlijk in Git bewaard te worden.
+
+De eerste toolopzet bevat een terugblik van 24 december 2023 tot en met
+24 december 2026, met 42 geselecteerde veranderingen en 18 korte lessen.
+De toolbronnen worden wekelijks op zaterdag gecontroleerd; de artikelselectie
+behoudt woensdag en zaterdag. Historische veranderingen blijven bewaard.
