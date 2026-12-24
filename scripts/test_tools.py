@@ -29,7 +29,7 @@ class Page(HTMLParser):
 class ToolPageTests(unittest.TestCase):
     def test_all_local_links_and_anchors_resolve(self):
         pages = {name: Page((ROOT / name).read_text())
-                 for name in ("index.html", "tools.html", "obsidian.html", "readwise.html", "drafts.html")}
+                 for name in ("index.html", "tools.html", "tools-updates-drie-jaar.html", "tools-updates-laatste-maand.html", "obsidian.html", "readwise.html", "drafts.html")}
         for name, page in pages.items():
             self.assertEqual(len(page.ids), len(set(page.ids)), name)
             for href in page.hrefs:
@@ -45,6 +45,30 @@ class ToolPageTests(unittest.TestCase):
         self.assertIn("tools.html", pages["index.html"].hrefs)
         self.assertNotIn("#tools", pages["index.html"].hrefs)
         self.assertNotIn("tools-title", pages["index.html"].ids)
+
+    def test_history_and_monthly_overviews_preserve_updates(self):
+        history = (ROOT / "tools-updates-drie-jaar.html").read_text()
+        monthly = (ROOT / "tools-updates-laatste-maand.html").read_text()
+        overview = Page((ROOT / "tools.html").read_text())
+        self.assertIn("tools-updates-drie-jaar.html", overview.hrefs)
+        self.assertIn("tools-updates-laatste-maand.html", overview.hrefs)
+        data = json.loads((ROOT / "tools.json").read_text())
+        from html import escape
+        from datetime import date
+        from calendar import monthrange
+        end = max(date.fromisoformat(t["checkedAt"]) for t in data.values())
+        month = end.month - 1 or 12
+        year = end.year if end.month > 1 else end.year - 1
+        start = date(year, month, min(end.day, monthrange(year, month)[1]))
+        for tool in data.values():
+            for item in tool["history"] + tool["updates"]:
+                self.assertIn(escape(item["title"]), history)
+            for item in tool["updates"]:
+                if not item.get("date") or start <= date.fromisoformat(item["date"]) <= end:
+                    self.assertIn(escape(item["title"]), monthly)
+                else:
+                    self.assertNotIn(escape(item["title"]), monthly)
+        self.assertIn("Recente releases zonder geverifieerde datum", monthly)
 
     def test_content_is_escaped_before_insertion(self):
         data = json.loads((ROOT / "tools.json").read_text())

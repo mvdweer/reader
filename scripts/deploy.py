@@ -15,7 +15,7 @@ from uuid import uuid4
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://reader.maschavandeweer.nl/"
 # Explicit allowlist: never upload source, configuration or personal files.
-PAGES = ("obsidian.html", "readwise.html", "drafts.html", "tools.html", "index.html")
+PAGES = ("obsidian.html", "readwise.html", "drafts.html", "tools-updates-drie-jaar.html", "tools-updates-laatste-maand.html", "tools.html", "index.html")
 
 
 def settings():
