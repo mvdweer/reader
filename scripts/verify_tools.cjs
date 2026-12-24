@@ -3,17 +3,17 @@ const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const data=JSON.parse(fs.readFileSync('tools.json','utf8'));
 const sharedStore=new Map();
-function setup(slug, store=sharedStore, blocked=false){
- const html=fs.readFileSync(slug+'.html','utf8');
+function setup(slug, store=sharedStore, blocked=false, mode="course"){
+ const html=fs.readFileSync(slug+(mode==='updates'?'-updates':'')+'.html','utf8');
  const script=html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
  function node(dataset={}){return {dataset,hidden:true,checked:false,textContent:'',attrs:{},events:{},setAttribute(k,v){this.attrs[k]=v},addEventListener(k,f){this.events[k]=f},closest(){return this.label??this}}}
- const ids=new Map(['storage-note','theme-toggle','update-count','progress'].map(id=>[id,node()]));
- const updates=data[slug].updates.map(u=>node({kind:u.kind}));
- const filters=['all','major','navigation','fix'].map(filter=>node({filter}));
- const boxes=data[slug].lessons.map(l=>{const box=node({lesson:l.id});box.label=node();return box;});
+ const ids=new Map(['storage-note','theme-toggle','update-count','progress'].filter(id=>html.includes('id="'+id+'"')).map(id=>[id,node()]));
+ const updates=[...html.matchAll(/data-kind="([^"]+)"/g)].map(m=>node({kind:m[1]}));
+ const filters=[...html.matchAll(/data-filter="([^"]+)"/g)].map(m=>node({filter:m[1]}));
+ const boxes=[...html.matchAll(/data-lesson="([^"]+)"/g)].map(m=>{const box=node({lesson:m[1]});box.label=node();return box;});
  const filterGroup=node(),root={dataset:{}};
  const doc={documentElement:root,body:{dataset:{tool:slug}},getElementById:id=>ids.get(id)??null,
- querySelector:()=>filterGroup,querySelectorAll:q=>q==='[data-kind]'?updates:q==='[data-filter]'?filters:boxes};
+ querySelector:()=>html.includes('class="filters"')?filterGroup:null,querySelectorAll:q=>q==='[data-kind]'?updates:q==='[data-filter]'?filters:boxes};
  const context={document:doc,window:{addEventListener(){}},location:{hash:''},matchMedia:()=>({matches:false}),localStorage:{
  getItem:key=>{if(blocked)throw Error('blocked');return store.get(key)??null},
  setItem:(key,value)=>{if(blocked)throw Error('blocked');store.set(key,value)}
@@ -23,11 +23,13 @@ function setup(slug, store=sharedStore, blocked=false){
 }
 for(const slug of Object.keys(data)){
  const t=setup(slug);
- assert.equal(t.updates.filter(u=>!u.hidden).length,data[slug].updates.length);
- for(const filter of t.filters){
+ assert.equal(t.updates.length,0);
+ const u=setup(slug,new Map(),false,'updates');
+ assert.equal(u.updates.filter(item=>!item.hidden).length,data[slug].updates.length);
+ for(const filter of u.filters){
   filter.events.click();
   const kind=filter.dataset.filter;
-  assert.equal(t.updates.filter(u=>!u.hidden).length,data[slug].updates.filter(u=>kind==='all'||u.kind===kind).length);
+  assert.equal(u.updates.filter(item=>!item.hidden).length,data[slug].updates.filter(item=>kind==='all'||item.kind===kind).length);
   assert.equal(filter.attrs['aria-pressed'],'true');
  }
  t.boxes[0].checked=true;t.boxes[0].events.change();
@@ -41,6 +43,7 @@ for(const slug of Object.keys(data)){
  assert.equal(setup(slug).root.dataset.theme,nextTheme);
  const corrupt=setup(slug,new Map([['reader-course-'+slug+'-v1','{"bad":1}']]));
  assert.equal(corrupt.boxes.filter(b=>b.checked).length,0);
+ setup(slug,new Map(),true,'updates');
  const denied=setup(slug,new Map(),true);
  denied.boxes[0].checked=true;denied.boxes[0].events.change();
  assert.match(denied.ids.get('storage-note').textContent,/zolang deze pagina open is/);
@@ -49,4 +52,4 @@ for(const slug of Object.keys(data)){
 const isolated=new Map([['reader-course-readwise-v1','["bewust-lezen"]']]);
 assert.equal(setup('readwise',isolated).boxes[0].checked,true);
 assert.equal(setup('drafts',isolated).boxes[0].checked,false);
-console.log('Passed: filters on all tool pages, progress save/remove, corrupt and blocked storage, shared theme and isolated course progress.');
+console.log('Passed: filters on separate update pages, progress save/remove, corrupt and blocked storage, shared theme and isolated course progress.');
