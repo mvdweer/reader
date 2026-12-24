@@ -499,7 +499,8 @@
       }
     ],
     "coverageStart": "2023-12-24",
-    "coverageEnd": "2026-12-24"
+    "coverageEnd": "2026-12-24",
+    "weeklyUpdates": []
   },
   "readwise": {
     "name": "Readwise",
@@ -1090,7 +1091,8 @@
       }
     ],
     "coverageStart": "2023-12-24",
-    "coverageEnd": "2026-12-24"
+    "coverageEnd": "2026-12-24",
+    "weeklyUpdates": []
   },
   "drafts": {
     "name": "Drafts",
@@ -1599,6 +1601,7 @@
       }
     ],
     "coverageStart": "2023-12-24",
-    "coverageEnd": "2026-12-24"
+    "coverageEnd": "2026-12-24",
+    "weeklyUpdates": []
   }
 }
