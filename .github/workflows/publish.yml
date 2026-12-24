@@ -27,7 +27,9 @@ jobs:
       - name: Filters en bewaarfuncties controleren
         run: node scripts/verify.cjs index.html
       - name: Publicatiescript controleren
-        run: python3 -m unittest discover -s scripts -p 'test_deploy.py' -v
+        run: python3 -m unittest discover -s scripts -p 'test_*.py' -v
+      - name: Toolfilters en cursusvoortgang controleren
+        run: node scripts/verify_tools.cjs
       - name: Status van de hostingkoppeling
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && (vars.DEPLOY_ENABLED != 'true' || vars.ANTAGONIST_FTP_HOST == '' || vars.ANTAGONIST_FTP_DIR == '')
         run: |
