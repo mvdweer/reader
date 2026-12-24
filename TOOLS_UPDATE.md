@@ -39,7 +39,7 @@ node scripts/verify.cjs index.html, node scripts/verify_tools.cjs en
 python3 -m unittest discover -s scripts -p 'test_*.py' -v.
 Publiceer via de bestaande GitHub/Antagonist-route en alleen bij inhoudelijke
 wijzigingen. Wijzigingen uitsluitend aan een controledatum vragen geen publicatie.
-Controleer na afloop alle vier publieke pagina’s. Geef aan wanneer lokale
+Controleer na afloop alle vijf publieke pagina’s. Geef aan wanneer lokale
 synchronisatie door ontbrekende computerverbinding niet kon worden uitgevoerd.
 
 De homepage en drie toolpagina’s worden gebouwd en gecontroleerd door dezelfde

@@ -29,7 +29,7 @@ class Page(HTMLParser):
 class ToolPageTests(unittest.TestCase):
     def test_all_local_links_and_anchors_resolve(self):
         pages = {name: Page((ROOT / name).read_text())
-                 for name in ("index.html", "obsidian.html", "readwise.html", "drafts.html")}
+                 for name in ("index.html", "tools.html", "obsidian.html", "readwise.html", "drafts.html")}
         for name, page in pages.items():
             self.assertEqual(len(page.ids), len(set(page.ids)), name)
             for href in page.hrefs:
@@ -40,7 +40,11 @@ class ToolPageTests(unittest.TestCase):
                 if anchor:
                     self.assertIn(anchor, pages[target or name].ids, (name, href))
         for tool in build_tools.TOOLS:
-            self.assertIn(tool + ".html", pages["index.html"].hrefs)
+            self.assertIn(tool + ".html", pages["tools.html"].hrefs)
+            self.assertIn("tools.html", pages[tool + ".html"].hrefs)
+        self.assertIn("tools.html", pages["index.html"].hrefs)
+        self.assertNotIn("#tools", pages["index.html"].hrefs)
+        self.assertNotIn("tools-title", pages["index.html"].ids)
 
     def test_content_is_escaped_before_insertion(self):
         data = json.loads((ROOT / "tools.json").read_text())
@@ -49,6 +53,7 @@ class ToolPageTests(unittest.TestCase):
             root = Path(directory)
             (root / "tools.json").write_text(json.dumps(data))
             (root / "tools-template.html").write_text((ROOT / "tools-template.html").read_text())
+            (root / "tools-overview-template.html").write_text((ROOT / "tools-overview-template.html").read_text())
             with patch.object(build_tools, "ROOT", root):
                 build_tools.build_tools()
             content = (root / "obsidian.html").read_text()

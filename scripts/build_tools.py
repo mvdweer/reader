@@ -62,13 +62,24 @@ def build_tools():
             ids.add(lesson["id"])
             lesson_id = slug + '-' + lesson["id"]
             lessons.append('<details class="lesson" id="' + escape(lesson_id, quote=True) + '"' + (' open' if n == 1 else '') + '><summary><span class="lesson-number">' + str(n) + '</span><span>' + escape(lesson["title"]) + '<small>' + escape(lesson["time"]) + ' · ' + escape(lesson["access"]) + '</small></span></summary><div class="lesson-body"><p>' + escape(lesson["intro"]) + '</p><ol>' + ''.join('<li>' + escape(s) + '</li>' for s in lesson["steps"]) + '</ol><div class="exercise"><strong>Probeer het zelf</strong><p>' + escape(lesson["exercise"]) + '</p><p><strong>Klaar als:</strong> ' + escape(lesson["result"]) + '</p></div>' + refs(lesson) + '<label class="complete" hidden><input type="checkbox" data-lesson="' + escape(lesson["id"], quote=True) + '"> Deze oefening heb ik gedaan</label></div></details>')
-        nav = '<a href="index.html">Leesselectie</a>' + ''.join('<a href="' + s + '.html"' + (' aria-current="page"' if slug == s else '') + '>' + escape(data[s]["name"]) + '</a>' for s in TOOLS)
-        replacements = {"SLUG": slug, "NAME": escape(tool["name"]), "INTRO": escape(tool["intro"]), "START": escape(tool["start"]), "CHECKED": checked.strftime('%d-%m-%Y'), "CHECK_NOTE": escape(tool["checkNote"]), "NAV": nav, "UPDATES": ''.join(updates), "HISTORY": ''.join(history), "FEATURES": ''.join(features), "LESSONS": ''.join(lessons), "SOURCES": ''.join('<li>' + link(s) + '</li>' for s in sources)}
+        nav = '<a href="index.html">Leesselectie</a><a href="tools.html" class="section-current">Tools &amp; minicursussen</a>'
+        tool_nav = ''.join('<a href="' + s + '.html"' + (' aria-current="page"' if slug == s else '') + '>' + escape(data[s]["name"]) + '</a>' for s in TOOLS)
+        replacements = {"SLUG": slug, "NAME": escape(tool["name"]), "INTRO": escape(tool["intro"]), "START": escape(tool["start"]), "CHECKED": checked.strftime('%d-%m-%Y'), "CHECK_NOTE": escape(tool["checkNote"]), "NAV": nav, "TOOL_NAV": tool_nav, "UPDATES": ''.join(updates), "HISTORY": ''.join(history), "FEATURES": ''.join(features), "LESSONS": ''.join(lessons), "SOURCES": ''.join('<li>' + link(s) + '</li>' for s in sources)}
         page = template
         for name, value in replacements.items():
             page = page.replace('<!-- ' + name + ' -->', value)
         assert '<!-- ' not in page, "Unresolved template placeholder"
         pages[slug + '.html'] = page
+    cards = []
+    for slug in TOOLS:
+        tool = data[slug]
+        checked = date.fromisoformat(tool["checkedAt"]).strftime('%d-%m-%Y')
+        cards.append('<article class="tool-card"><p class="eyebrow">' + str(len(tool["lessons"])) + ' korte lessen</p><h2><a href="' + slug + '.html">' + escape(tool["name"]) + '</a></h2><p>' + escape(tool["intro"]) + '</p><p class="meta">Bronnen gecontroleerd: ' + checked + '</p><div class="tool-links"><a href="' + slug + '.html#updates">Updates →</a><a href="' + slug + '.html#minicursus">Minicursus →</a></div></article>')
+    overview = (ROOT / "tools-overview-template.html").read_text()
+    styles = template.split('<style>', 1)[1].split('</style>', 1)[0]
+    overview = overview.replace('<!-- STYLES -->', styles).replace('<!-- CARDS -->', ''.join(cards))
+    assert '<!-- ' not in overview, "Unresolved overview placeholder"
+    pages['tools.html'] = overview
     # Complete validation before replacing any output.
     for filename, page in pages.items():
         temporary = ROOT / ('.' + filename + '.tmp')
