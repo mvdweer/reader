@@ -1,0 +1,845 @@
+{
+  "obsidian": {
+    "name": "Obsidian",
+    "checkedAt": "2026-12-24",
+    "intro": "Van losse notities naar samenhang. Lees welke veranderingen ertoe doen, vind verplaatste menu’s terug en probeer functies met je eigen aantekeningen.",
+    "start": "Wil je meer verbanden leggen? Begin bij les 2. Gebruik je Obsidian intensief, bekijk dan eerst de menuwijzigingen van versie 1.16.",
+    "checkNote": "Gecontroleerd: de openbare desktop- en mobiele release 1.16 van 22 december 2026 en de officiële handleidingen. Bases is een bestaande functie, geen nieuwe introductie in deze editie.",
+    "sources": {
+      "desktop": {
+        "label": "Desktop 1.16 · 22 december 2026",
+        "url": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/"
+      },
+      "mobile": {
+        "label": "Mobiel 1.16 · 22 december 2026",
+        "url": "https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/"
+      },
+      "bases": {
+        "label": "Bases uitgelegd",
+        "url": "https://obsidian.md/help/bases"
+      },
+      "links": {
+        "label": "Interne links",
+        "url": "https://obsidian.md/help/links"
+      },
+      "templates": {
+        "label": "Templates",
+        "url": "https://obsidian.md/help/plugins/templates"
+      },
+      "changelog": {
+        "label": "Alle Obsidian updates",
+        "url": "https://obsidian.md/changelog/"
+      }
+    },
+    "updates": [
+      {
+        "kind": "major",
+        "version": "1.16 · desktop",
+        "date": "2026-12-22",
+        "title": "Elke nieuwe notitie kan met een sjabloon beginnen",
+        "text": "Een standaardtemplate kan automatisch in een lege nieuwe notitie worden ingevuld. Daily notes en Unique notes houden hun eigen templates.",
+        "action": "Kies in Settings → Files and links → Default template for new notes een structuur voor je kennisnotities.",
+        "sources": [
+          "desktop"
+        ]
+      },
+      {
+        "kind": "major",
+        "version": "1.16 · mobiel",
+        "date": "2026-12-22",
+        "title": "Scannen, tekenen en sneller vastleggen",
+        "text": "De mobiele app krijgt ingebouwd scannen en tekenen. Quick Capture komt naar Android; live spraaktranscriptie vereist Android 13 of nieuwer.",
+        "action": "Probeer één papieren aantekening via het bijlagemenu vast te leggen en schrijf er je eigen gedachte bij.",
+        "sources": [
+          "mobile"
+        ]
+      },
+      {
+        "kind": "navigation",
+        "version": "1.16 · desktop",
+        "date": "2026-12-22",
+        "title": "Splitsen en backlinks hebben een andere plek",
+        "text": "Split right en Split down staan in het tabmenu. Backlinks in document staat nu in het contextmenu van de notitiemarge en heet Backlinks.",
+        "action": "Open de tab voor splitsen; klik met rechts in de marge voor backlinks.",
+        "sources": [
+          "desktop"
+        ]
+      },
+      {
+        "kind": "navigation",
+        "version": "1.16 · desktop",
+        "date": "2026-12-22",
+        "title": "Nieuwe namen voor de weergaven",
+        "text": "De weergaven heten Read, Edit en Source. Default view for new tabs vervangt de eerdere instelling Default editing mode.",
+        "action": "Controleer je standaardweergave als nieuwe tabs anders openen dan je verwacht.",
+        "sources": [
+          "desktop"
+        ]
+      },
+      {
+        "kind": "navigation",
+        "version": "1.16 · mobiel",
+        "date": "2026-12-22",
+        "title": "Navigatie en werkbalk zelf indelen",
+        "text": "Met de native interface kun je de navigatie en editorwerkbalk aanpassen via Settings → Interface. Sommige zijbalkknoppen staan in More options bij de weergavewisselaar.",
+        "action": "Geef één veelgebruikte opdracht een direct bereikbare plek.",
+        "sources": [
+          "mobile"
+        ]
+      },
+      {
+        "kind": "fix",
+        "version": "1.16 · desktop",
+        "date": "2026-12-22",
+        "title": "Sneller starten en werken met tabellen",
+        "text": "De release verbetert opstarten, indexeren en grote tabellen.",
+        "action": "Vooral relevant bij veel links of bijlagen; hiervoor hoef je geen nieuwe werkwijze aan te leren.",
+        "sources": [
+          "desktop"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "Interne links",
+        "use": "Verbind gedachten en beschrijf de relatie tussen notities.",
+        "access": "Ingebouwd",
+        "sources": [
+          "links"
+        ]
+      },
+      {
+        "name": "Verwijzen naar een kopje of blok",
+        "use": "Link gericht naar één passage in een lange notitie.",
+        "access": "Ingebouwd",
+        "sources": [
+          "links"
+        ]
+      },
+      {
+        "name": "Templates",
+        "use": "Gebruik een vaste structuur voor reflecties of bronnotities.",
+        "access": "Core plugin",
+        "sources": [
+          "templates"
+        ]
+      },
+      {
+        "name": "Bases",
+        "use": "Bekijk, sorteer en filter je notities op hun properties, bijvoorbeeld voor een leeslijst.",
+        "access": "Core plugin; lokale Markdownbestanden",
+        "sources": [
+          "bases"
+        ]
+      },
+      {
+        "name": "Standaardtemplate",
+        "use": "Begin lege nieuwe notities automatisch met een template.",
+        "access": "Vanaf 1.16",
+        "sources": [
+          "desktop"
+        ]
+      },
+      {
+        "name": "Scannen en tekenen",
+        "use": "Leg papier of een schets vast vanuit je notitie.",
+        "access": "Mobiel 1.16; apparaatverschillen",
+        "sources": [
+          "mobile"
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "id": "bronnotitie",
+        "title": "Een bronnotitie waar je later iets aan hebt",
+        "time": "8 minuten",
+        "access": "Basisfuncties",
+        "intro": "Werk met één artikel dat je voor je onderwijspraktijk wilt bewaren.",
+        "steps": [
+          "Maak een notitie met een herkenbare titel. Zet de oorspronkelijke URL bovenaan.",
+          "Gebruik de kopjes Kernidee, Mijn reactie en Vervolgvragen. Vat het kernidee in maximaal drie eigen zinnen samen.",
+          "Zet een letterlijk citaat apart van je eigen tekst. Noteer waarom het artikel relevant is voor je werk."
+        ],
+        "exercise": "Verwerk een artikel over AI in het hoger onderwijs. Schrijf één vraag op die het artikel voor jouw praktijk nog niet beantwoordt.",
+        "result": "je kunt uitleggen waarom je deze bron bewaarde.",
+        "sources": [
+          "templates"
+        ]
+      },
+      {
+        "id": "verbinden",
+        "title": "Twee notities verbinden met een reden",
+        "time": "7 minuten",
+        "access": "Ingebouwde links",
+        "intro": "Een link wordt bruikbaar als je beschrijft wat het verband is.",
+        "steps": [
+          "Open je bronnotitie en kies één gedachte die bij een andere notitie past.",
+          "Typ twee openingshaken en selecteer de andere notitie uit de suggesties. Je kunt ook een nieuwe notitienaam tussen dubbele haken zetten.",
+          "Schrijf naast de link waarom je verwijst: ondersteuning, tegenspraak, voorbeeld of vervolgvraag.",
+          "Open de link en controleer of je bij de bedoelde gedachte komt."
+        ],
+        "exercise": "Verbind een notitie over AI-geletterdheid met een notitie over toetsing. Schrijf: “Dit vraagt om een andere toetsvorm, omdat …”.",
+        "result": "je één inhoudelijk verband hebt beschreven.",
+        "sources": [
+          "links"
+        ]
+      },
+      {
+        "id": "template",
+        "title": "Een vaste structuur voor eigen gedachten",
+        "time": "10 minuten",
+        "access": "Templates; standaardtemplate vanaf 1.16",
+        "intro": "Laat een template je schrijven ondersteunen.",
+        "steps": [
+          "Maak een map Templates met een notitie Kennisnotitie. Gebruik de kopjes Gedachte, Onderbouwing, Verbanden en Open vraag.",
+          "Zet de core plugin Templates aan en stel die map in als Template folder location.",
+          "Open een lege proefnotitie en voer via het opdrachtpalet Templates: Insert template uit.",
+          "Wil je dit voor alle lege nieuwe notities? Kies de template in versie 1.16 via Settings → Files and links → Default template for new notes."
+        ],
+        "exercise": "Vul één proefnotitie met een eigen standpunt over AI bij schrijfopdrachten.",
+        "result": "je een bruikbare structuur hebt die niet onnodig veel invulwerk vraagt.",
+        "sources": [
+          "templates",
+          "desktop"
+        ]
+      },
+      {
+        "id": "bases",
+        "title": "Een leeslijst maken met Bases",
+        "time": "12 minuten",
+        "access": "Core plugin Bases",
+        "intro": "Gebruik een overzicht om te kiezen wat je hierna verwerkt.",
+        "steps": [
+          "Kies drie bronnotities. Geef ze dezelfde properties onderwerp en status, bijvoorbeeld AI en te lezen.",
+          "Zet Bases aan bij de core plugins. Maak via het opdrachtpalet een base en kies de tabelweergave.",
+          "Toon bestandsnaam, onderwerp en status. Filter zodat alleen je bronnotities zichtbaar zijn.",
+          "Filter op status te lezen. Verander bij één bron de status in verwerkt en bekijk het resultaat."
+        ],
+        "exercise": "Maak een overzicht van drie bronnen en kies welke je deze week verwerkt.",
+        "result": "je de leesstatus kunt overzien zonder alle notities te openen.",
+        "sources": [
+          "bases"
+        ]
+      }
+    ]
+  },
+  "readwise": {
+    "name": "Readwise",
+    "checkedAt": "2026-12-24",
+    "intro": "Meer doen met wat je leest. Ontdek Reader voor je leeswerk en Highlights voor het terughalen van ideeën, met een route naar je eigen notities in Obsidian. Reader bevat de volledige documenten; Highlights verzamelt je markeringen voor herhaling en export.",
+    "start": "Lees één artikel in Reader, markeer één belangrijk idee en schrijf er je eigen reactie bij. Dat is het vertrekpunt van les 1 en 2.",
+    "checkNote": "Gecontroleerd: het wekelijkse changelog tot en met 18 december 2026, de grote productupdate van 7 augustus en de documentatie. Het oudere overzicht op readwise.io/changelog bevat niet alle Reader-updates. Books is een aparte uitbreiding.",
+    "sources": {
+      "weekly": {
+        "label": "Wekelijks changelog",
+        "url": "https://docs.readwise.io/changelog"
+      },
+      "august": {
+        "label": "Grote update · 7 augustus 2026",
+        "url": "https://blog.readwise.io/update-aug2026/"
+      },
+      "books": {
+        "label": "Readwise Books · 16 december 2026",
+        "url": "https://blog.readwise.io/readwise-books-launched/"
+      },
+      "reader": {
+        "label": "Wat is Reader?",
+        "url": "https://docs.readwise.io/reader/docs"
+      },
+      "highlights": {
+        "label": "Wat is Readwise?",
+        "url": "https://docs.readwise.io/readwise"
+      },
+      "views": {
+        "label": "Filtered Views",
+        "url": "https://docs.readwise.io/reader/docs/faqs/filtered-views"
+      },
+      "ghost": {
+        "label": "Ghostreader",
+        "url": "https://docs.readwise.io/reader/guides/ghostreader/overview"
+      },
+      "global": {
+        "label": "Global Ghostreader",
+        "url": "https://docs.readwise.io/reader/guides/ghostreader/global"
+      },
+      "export": {
+        "label": "Highlights exporteren",
+        "url": "https://docs.readwise.io/highlights/docs/exporting-highlights"
+      },
+      "audio": {
+        "label": "Tekst laten voorlezen",
+        "url": "https://docs.readwise.io/reader/docs/faqs/text-to-speech"
+      }
+    },
+    "updates": [
+      {
+        "kind": "major",
+        "version": "Reader · grote productupdate",
+        "date": "2026-08-07",
+        "title": "Vragen stellen over je hele leesbibliotheek",
+        "text": "Global Ghostreader zoekt op web en desktop in je Reader-bibliotheek en geeft antwoorden met bronverwijzingen. Op mobiel kun je met afzonderlijke documenten chatten.",
+        "action": "Stel een afgebakende vraag en open de aangehaalde passages. Controleer het antwoord aan de bronnen.",
+        "sources": [
+          "august",
+          "global"
+        ]
+      },
+      {
+        "kind": "major",
+        "version": "Books · publieke introductie",
+        "date": "2026-12-16",
+        "title": "Een aparte uitbreiding: Readwise Books",
+        "text": "Readwise heeft Books publiek gelanceerd als uitbreiding naast Reader en Highlights.",
+        "action": "Verken dit als je ook je boekenwerk in het Readwise-ecosysteem wilt onderbrengen. Voor deze cursus is het niet nodig.",
+        "sources": [
+          "books"
+        ]
+      },
+      {
+        "kind": "major",
+        "version": "Reader · iOS",
+        "date": "2026-12-18",
+        "title": "Voorlezen via CarPlay",
+        "text": "Reader ondersteunt CarPlay voor tekst-naar-spraak; Continue, Inbox en Later zijn bereikbaar vanaf het autoscherm.",
+        "action": "Relevant als je opgeslagen artikelen beluistert. Probeer eerst één kort artikel.",
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "kind": "navigation",
+        "version": "Highlights · web",
+        "date": "2026-12-18",
+        "title": "Nieuw ontwerp zelf inschakelen",
+        "text": "Het nieuwe webontwerp van Highlights is beschikbaar via de banner Try the new design of de accountinstellingen.",
+        "action": "Zoek je review en bibliotheek eerst terug wanneer je het nieuwe ontwerp probeert.",
+        "sources": [
+          "weekly"
+        ]
+      },
+      {
+        "kind": "fix",
+        "version": "Reader · PDF’s en filters",
+        "date": "2026-12-18",
+        "title": "PDF delen verstuurt het bestand",
+        "text": "Een geüploade PDF wordt bij delen als bestand verstuurd in plaats van als persoonlijke link. Ook zoeken binnen documenten en mobiele filters zijn verbeterd.",
+        "action": "Controleer vóór het delen of het de bedoeling is dat de ontvanger het PDF-bestand krijgt.",
+        "sources": [
+          "weekly"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "Reader: alles bij elkaar",
+        "use": "Lees artikelen, nieuwsbrieven, PDF’s, EPUB’s en video-inhoud op één plek.",
+        "access": "Reader",
+        "sources": [
+          "reader"
+        ]
+      },
+      {
+        "name": "Markeringen en eigen notities",
+        "use": "Leg een passage vast en beschrijf waarom je die belangrijk vindt.",
+        "access": "Reader → Highlights",
+        "sources": [
+          "reader"
+        ]
+      },
+      {
+        "name": "RSS en nieuwsbrieven",
+        "use": "Laat bronnen binnenkomen en kies bewust wat je gaat lezen.",
+        "access": "Reader",
+        "sources": [
+          "reader"
+        ]
+      },
+      {
+        "name": "Filtered Views",
+        "use": "Maak automatische verzamelingen op basis van tags, auteur of andere kenmerken.",
+        "access": "Reader; web en mobiel",
+        "sources": [
+          "views"
+        ]
+      },
+      {
+        "name": "Tekst-naar-spraak",
+        "use": "Luister naar documenten; PDF’s gebruiken de tekstweergave.",
+        "access": "Reader; bruikbare documenttekst nodig",
+        "sources": [
+          "audio"
+        ]
+      },
+      {
+        "name": "Ghostreader per document",
+        "use": "Vraag tijdens het lezen om uitleg, vertaling of samenvatting.",
+        "access": "Reader; AI-instellingen bepalen toegang",
+        "sources": [
+          "ghost"
+        ]
+      },
+      {
+        "name": "Global Ghostreader",
+        "use": "Zoek verbanden en stel vragen over meerdere bronnen.",
+        "access": "Reader; web en desktop",
+        "sources": [
+          "global"
+        ]
+      },
+      {
+        "name": "Daily Review",
+        "use": "Haal markeringen regelmatig terug in plaats van ze alleen op te slaan.",
+        "access": "Readwise Highlights",
+        "sources": [
+          "highlights"
+        ]
+      },
+      {
+        "name": "Themed Reviews en Mastery",
+        "use": "Herhaal rond een onderwerp of oefen met actief ophalen.",
+        "access": "Readwise Highlights",
+        "sources": [
+          "highlights"
+        ]
+      },
+      {
+        "name": "Chat With Highlights",
+        "use": "Stel vragen over je verzameling markeringen.",
+        "access": "Highlights; andere verzameling dan Reader-documenten",
+        "sources": [
+          "highlights"
+        ]
+      },
+      {
+        "name": "Export naar Obsidian",
+        "use": "Breng markeringen over naar je notitie-app.",
+        "access": "Highlights-export; geen tweerichtingssynchronisatie",
+        "sources": [
+          "export"
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "id": "bewust-lezen",
+        "title": "Een kleine, haalbare leesvoorraad",
+        "time": "8 minuten",
+        "access": "Reader",
+        "intro": "Onze suggestie: begin met drie stukken en een duidelijke leesvraag.",
+        "steps": [
+          "Bewaar één artikel via de browserextensie of het deelmenu. Voeg eventueel één PDF en één nieuwsbrief toe.",
+          "Bepaal waarom je elk stuk wilt lezen: een vraag beantwoorden, een standpunt onderzoeken of een werkvorm verbeteren.",
+          "Gebruik je bibliotheekindeling, bijvoorbeeld Inbox, Later en Archive, om je eerstvolgende leeskeuze duidelijk te maken. De indeling kan per instelling verschillen."
+        ],
+        "exercise": "Kies één artikel voor vandaag en formuleer: “Wat kan ik hiermee in mijn onderwijspraktijk?”",
+        "result": "je weet welk stuk je eerst leest en waarom.",
+        "sources": [
+          "reader",
+          "views"
+        ]
+      },
+      {
+        "id": "annoteren",
+        "title": "Van markering naar eigen gedachte",
+        "time": "10 minuten",
+        "access": "Reader en Highlights",
+        "intro": "Een markering wordt waardevoller als je er iets aan toevoegt.",
+        "steps": [
+          "Lees het gekozen artikel en markeer één passage die echt iets toevoegt.",
+          "Schrijf bij de markering wat het idee bevestigt, verandert of betwist.",
+          "Gebruik hooguit één of twee tags om het onderwerp terug te vinden.",
+          "Bekijk de markering later in Highlights, waar Reader-markeringen automatisch terechtkomen."
+        ],
+        "exercise": "Vergelijk één bewering met je ervaring als docent. Schrijf een overeenkomst én een verschil.",
+        "result": "de markering met je reactie te begrijpen is zonder het hele artikel.",
+        "sources": [
+          "reader",
+          "highlights"
+        ]
+      },
+      {
+        "id": "leesplank",
+        "title": "Een leesplank voor AI en onderwijs",
+        "time": "10 minuten",
+        "access": "Reader; webroute",
+        "intro": "Een Filtered View is een opgeslagen selectie die meegroeit met je bibliotheek.",
+        "steps": [
+          "Geef twee documenten de tag ai-onderwijs.",
+          "Klik op de tag om de selectie te openen.",
+          "Bewaar de Filtered View als AI & onderwijs. Zet hem eventueel in de zijbalk.",
+          "Geef een derde document dezelfde tag en controleer of het verschijnt. Op mobiel kun je vanuit de tagweergave Save gebruiken."
+        ],
+        "exercise": "Maak één thematische leesplank die je op woensdag of zaterdag kort wilt bekijken.",
+        "result": "een nieuw getagd document vanzelf in jouw leesplank verschijnt.",
+        "sources": [
+          "views"
+        ]
+      },
+      {
+        "id": "herhalen",
+        "title": "Vijf minuten terughalen wat je las",
+        "time": "5 minuten",
+        "access": "Readwise Highlights",
+        "intro": "Gebruik herhalen als aanleiding om iets te schrijven; dit is een voorgestelde routine.",
+        "steps": [
+          "Open Daily Review en bekijk enkele markeringen.",
+          "Probeer vóór het teruglezen zelf te zeggen wat het idee betekende.",
+          "Kies één markering waar je nu iets mee kunt en schrijf een vervolgstap.",
+          "Verken desgewenst Themed Reviews voor een onderwerp of Mastery voor actief ophalen."
+        ],
+        "exercise": "Schrijf één alinea: “Dit idee is bruikbaar voor …, omdat …”.",
+        "result": "je een idee hebt teruggehaald en aan een actuele vraag gekoppeld.",
+        "sources": [
+          "highlights"
+        ]
+      },
+      {
+        "id": "obsidian",
+        "title": "Eén bron verwerken in Obsidian",
+        "time": "12 minuten",
+        "access": "Highlights-export en Obsidian",
+        "intro": "Test de verbinding eerst met één bron.",
+        "steps": [
+          "Open de Readwise-exportinstellingen en volg de officiële Obsidian-instructies. Kies een herkenbare doelmap.",
+          "Laat één bron met markeringen binnenkomen. Controleer titel, bronverwijzing en notities.",
+          "Maak daarnaast een eigen kennisnotitie in Obsidian. Beschrijf één gedachte en link naar de geïmporteerde bronnotitie.",
+          "Voeg een nieuwe markering toe in Readwise en controleer de volgende export. Nieuwe markeringen worden toegevoegd; wijzigingen aan eerder geëxporteerde passages worden niet vanzelf teruggeschreven."
+        ],
+        "exercise": "Verwerk één markering tot een eigen notitie met een beredeneerd verband naar een bestaande gedachte.",
+        "result": "je eigen tekst en de geïmporteerde bron herkenbaar uit elkaar blijven.",
+        "sources": [
+          "export"
+        ]
+      },
+      {
+        "id": "vragen",
+        "title": "Een vraag over je bibliotheek onderzoeken",
+        "time": "10 minuten",
+        "access": "Global Ghostreader; web of desktop",
+        "intro": "Gebruik AI als zoekhulp en vergelijk het antwoord met de bronnen.",
+        "steps": [
+          "Open Ghostreader in de zijbalk. Ontbreekt het, controleer dan Global Ghostreader in Ghostreader preferences.",
+          "Vraag: “Welke opgeslagen bronnen bespreken AI-geletterdheid bij docenten? Geef overeenkomsten en verschillen met bronverwijzingen.”",
+          "Open minstens twee genoemde passages en controleer of de auteurs correct worden weergegeven.",
+          "Noteer wat niet met bronnen te onderbouwen is en formuleer zelf je conclusie."
+        ],
+        "exercise": "Onderzoek een thema waarvoor je meerdere bronnen hebt opgeslagen. Bewaar één gecontroleerde conclusie in je eigen woorden.",
+        "result": "je de conclusie kunt terugvoeren op gelezen passages, inclusief tegenspraak.",
+        "sources": [
+          "global"
+        ]
+      }
+    ]
+  },
+  "drafts": {
+    "name": "Drafts",
+    "checkedAt": "2026-12-24",
+    "intro": "Vang een gedachte op en beslis daarna wat je ermee doet. Ontdek hoe tags, acties en werkruimtes een bruikbare tussenstap maken voor je schrijfwerk.",
+    "start": "Begin met één gedachte en één eenvoudige actie, zoals kopiëren. Werk daarna toe naar een eigen werkruimte of automatisering. Les 1 en 3 vormen samen een korte start.",
+    "checkNote": "Gecontroleerd: de officiële release notes (bovenaan versie 56.0.2) en de gebruikershandleiding. De release notes noemen bij deze versies geen publicatiedatum. Daarom vermelden we de versie en geen verzonnen releasedatum. De controledatum is 24 december 2026.",
+    "sources": {
+      "releases": {
+        "label": "Officiële release notes",
+        "url": "https://docs.getdrafts.com/changelog/"
+      },
+      "start": {
+        "label": "Aan de slag",
+        "url": "https://docs.getdrafts.com/gettingstarted/"
+      },
+      "manage": {
+        "label": "Notities beheren",
+        "url": "https://docs.getdrafts.com/drafts/"
+      },
+      "actions": {
+        "label": "Acties gebruiken",
+        "url": "https://docs.getdrafts.com/actions/"
+      },
+      "capture": {
+        "label": "Mac Capture Window",
+        "url": "https://docs.getdrafts.com/docs/extensions/capture-window"
+      },
+      "dictation": {
+        "label": "Dicteren",
+        "url": "https://docs.getdrafts.com/docs/editor/dictation"
+      },
+      "workspaces": {
+        "label": "Workspaces",
+        "url": "https://docs.getdrafts.com/docs/drafts/workspaces"
+      },
+      "pro": {
+        "label": "Wat vraagt Drafts Pro?",
+        "url": "https://docs.getdrafts.com/draftspro"
+      },
+      "console": {
+        "label": "Chat Console en vereisten",
+        "url": "https://docs.getdrafts.com/docs/actions/console"
+      },
+      "flags": {
+        "label": "Tags en vlaggen",
+        "url": "https://docs.getdrafts.com/docs/drafts/tagging"
+      }
+    },
+    "updates": [
+      {
+        "kind": "major",
+        "version": "56.0 · Mac",
+        "date": null,
+        "title": "Ingebouwde koppeling voor automatisering",
+        "text": "De MCP-server en CLI zijn nu in Drafts zelf ingebouwd. Je kunt ze inschakelen via Settings → Integrations. Schrijven via deze koppeling vereist Pro.",
+        "action": "Verkennen als je externe automatisering met Drafts wilt verbinden; de basislessen werken zonder deze koppeling.",
+        "sources": [
+          "releases"
+        ]
+      },
+      {
+        "kind": "major",
+        "version": "56.0 · Chat Console",
+        "date": null,
+        "title": "Ook eigen modelservers gebruiken",
+        "text": "Chat Console kan met eigen OpenAI-compatibele modelservers werken. De handleiding beschrijft de apparaat- en abonnementseisen.",
+        "action": "Bekijk dit als vervolgstap wanneer je bewust een lokaal model wilt gebruiken. Controleer eerst de vereisten.",
+        "sources": [
+          "releases",
+          "console"
+        ]
+      },
+      {
+        "kind": "navigation",
+        "version": "56.0 · iOS",
+        "date": null,
+        "title": "Knoppen rond de editor aanpassen",
+        "text": "In Settings → Appearance bepaal je welke functies zichtbaar zijn in de editorwerkbalken.",
+        "action": "Begin met één wijziging: maak ruimte voor een knop die je vaak gebruikt.",
+        "sources": [
+          "releases"
+        ]
+      },
+      {
+        "kind": "navigation",
+        "version": "55.0 · Mac en iOS",
+        "date": null,
+        "title": "Nieuwe instellingen en geresette sneltoetsen",
+        "text": "Instellingen zijn opnieuw ingericht en doorzoekbaar op ondersteunde systemen. Globale Mac-sneltoetsen werden in 55.0 gereset.",
+        "action": "Werkt je sneltoets niet meer? Wijs hem opnieuw toe via Settings → General.",
+        "sources": [
+          "releases"
+        ]
+      },
+      {
+        "kind": "fix",
+        "version": "56.0.2",
+        "date": null,
+        "title": "Reparaties bij acties en importeren",
+        "text": "Er zijn reparaties voor bestandsacties en het importeren van acties. Apex Markdown is daarnaast als extra renderoptie toegevoegd.",
+        "action": "Vooral relevant als je acties of bijzondere Markdown-uitvoer gebruikt.",
+        "sources": [
+          "releases"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "name": "Direct typen en bewaren",
+        "use": "Vang gedachten op zonder eerst een map of bestandsnaam te kiezen.",
+        "access": "Gratis basis",
+        "sources": [
+          "start",
+          "manage"
+        ]
+      },
+      {
+        "name": "Dicteren",
+        "use": "Leg een gedachte sprekend vast en redigeer de tekst daarna.",
+        "access": "Systeem- en taalondersteuning verschilt",
+        "sources": [
+          "dictation"
+        ]
+      },
+      {
+        "name": "Mac Capture Window",
+        "use": "Leg tekst vast terwijl je in een andere app werkt.",
+        "access": "Mac; toevoegen aan bestaande tekst vraagt Pro",
+        "sources": [
+          "capture"
+        ]
+      },
+      {
+        "name": "Inbox, archief, tags en vlaggen",
+        "use": "Geef losse teksten een status en vind ze gericht terug.",
+        "access": "Gratis basis",
+        "sources": [
+          "manage",
+          "flags"
+        ]
+      },
+      {
+        "name": "Bestaande acties uitvoeren",
+        "use": "Verwerk tekst of stuur hem door naar een andere app.",
+        "access": "Ingebouwd of geïnstalleerd; actie kan extra eisen hebben",
+        "sources": [
+          "actions",
+          "pro"
+        ]
+      },
+      {
+        "name": "Eigen acties maken",
+        "use": "Leg een terugkerende schrijfstap vast, eventueel met meerdere stappen.",
+        "access": "Pro",
+        "sources": [
+          "actions",
+          "pro"
+        ]
+      },
+      {
+        "name": "Workspaces",
+        "use": "Bewaar filters, sortering en bijpassende actiegroepen per project.",
+        "access": "Pro; Default workspace ook zonder Pro",
+        "sources": [
+          "workspaces",
+          "pro"
+        ]
+      },
+      {
+        "name": "Mail Drop",
+        "use": "Laat een e-mail als draft binnenkomen.",
+        "access": "Pro",
+        "sources": [
+          "pro"
+        ]
+      },
+      {
+        "name": "Chat Console",
+        "use": "Werk met AI aan je teksten en je notitieverzameling.",
+        "access": "Pro, Drafts 54+, OS 27+, Apple Intelligence-apparaat met AI aan",
+        "sources": [
+          "console"
+        ]
+      },
+      {
+        "name": "MCP en CLI",
+        "use": "Verbind Drafts op de Mac met externe automatisering.",
+        "access": "Ingebouwd vanaf 56.0; schrijven vereist Pro",
+        "sources": [
+          "releases"
+        ]
+      }
+    ],
+    "lessons": [
+      {
+        "id": "vastleggen",
+        "title": "Een gedachte vangen zonder te onderbreken",
+        "time": "5 minuten",
+        "access": "Gratis basis; Mac of iOS",
+        "intro": "Laat vastleggen klein genoeg blijven om het echt te doen.",
+        "steps": [
+          "Open Drafts en schrijf één gedachte, vraag of observatie.",
+          "Gebruik de eerste regel als herkenbare titel, bijvoorbeeld Vraag voor teamoverleg.",
+          "Probeer op de Mac Capture via het Drafts-menu in de menubalk. Sla tekst in het capturevenster expliciet op met Save.",
+          "Controleer de notitielijst. Gewone drafts in de editor worden automatisch bewaard."
+        ],
+        "exercise": "Schrijf in twee minuten een observatie over je werk die je later wilt uitzoeken. Laat de formulering ruw.",
+        "result": "je de gedachte hebt vastgelegd en weer verder kunt.",
+        "sources": [
+          "start",
+          "manage",
+          "capture"
+        ]
+      },
+      {
+        "id": "sorteren",
+        "title": "Een inbox met een duidelijke volgende stap",
+        "time": "8 minuten",
+        "access": "Gratis basis",
+        "intro": "Gebruik tags voor onderwerpen en je inbox voor teksten die nog aandacht vragen.",
+        "steps": [
+          "Geef drie drafts een korte onderwerptag, bijvoorbeeld onderwijs of schrijven.",
+          "Gebruik een vlag voor de ene tekst die je eerst wilt verwerken.",
+          "Verwerk een tekst die klaar is en verplaats hem naar Archive.",
+          "Zoek de tekst terug. Kijk of een actief filter je resultaten beperkt."
+        ],
+        "exercise": "Breng drie losse teksten terug tot één volgende actie, één archiefstuk en één open vraag.",
+        "result": "je weet welke tekst om aandacht vraagt en de rest terug kunt vinden.",
+        "sources": [
+          "manage",
+          "flags"
+        ]
+      },
+      {
+        "id": "acties",
+        "title": "Eén tekst gebruiken buiten Drafts",
+        "time": "7 minuten",
+        "access": "Bestaande acties; doorgaans gratis",
+        "intro": "Een actie laat je iets doen met de tekst die je al hebt.",
+        "steps": [
+          "Maak een proefdraft met drie zinnen over een blogidee.",
+          "Open de Action List: op iOS met een veeg naar links in de editor; op Mac via de rechterknop in de werkbalk of het View-menu.",
+          "Kies een bestaande kopieeractie. De naam hangt af van je geïnstalleerde actiegroep.",
+          "Plak de tekst in een lege proefnotitie in Obsidian en controleer het resultaat."
+        ],
+        "exercise": "Breng één gedachte uit Drafts over naar Obsidian en voeg een verband met een bestaande notitie toe.",
+        "result": "je een volledige tekst hebt overgebracht en weet welke stap je later zou willen vereenvoudigen.",
+        "sources": [
+          "actions",
+          "start"
+        ]
+      },
+      {
+        "id": "werkruimte",
+        "title": "Een eigen schrijfwerkruimte",
+        "time": "10 minuten",
+        "access": "Pro; alternatief zonder Pro in stap 4",
+        "intro": "Maak een gerichte selectie voor één project.",
+        "steps": [
+          "Geef twee proefdrafts de tag blog en één andere draft de tag onderwijs.",
+          "Open boven de draftlijst het Workspaces-menu en maak een workspace Blog met tagfilter blog.",
+          "Kies een sorteervolgorde en eventueel een actiegroep. Wissel naar Default en terug.",
+          "Zonder Pro: gebruik dezelfde tagfilter handmatig wanneer je aan je blog wilt werken."
+        ],
+        "exercise": "Maak een context waarin je alleen de teksten voor je volgende blog ziet.",
+        "result": "je zonder tekstkopieën naar je projectselectie kunt terugkeren.",
+        "sources": [
+          "workspaces",
+          "pro"
+        ]
+      },
+      {
+        "id": "spreken",
+        "title": "Een gesproken idee omzetten in bruikbare tekst",
+        "time": "7 minuten",
+        "access": "Dicteerondersteuning verschilt per systeem",
+        "intro": "Spreken levert een eerste versie op; de redactie doe je daarna.",
+        "steps": [
+          "Gebruik op iOS de microfoon van het toetsenbord of de dicteerfunctie van Drafts. Op Mac kun je File → New with Dictation gebruiken.",
+          "Spreek ongeveer een minuut over één vraag.",
+          "Lees terug en herstel herkenningsfouten, vooral namen en vaktermen.",
+          "Zet bovenaan één zin die de kern uitdrukt en voeg een onderwerptag toe."
+        ],
+        "exercise": "Spreek je reactie op een artikel in en herschrijf die tot een korte, eigen observatie.",
+        "result": "je één helder idee uit de ruwe transcriptie hebt gehaald.",
+        "sources": [
+          "dictation"
+        ]
+      },
+      {
+        "id": "eigen-actie",
+        "title": "Een terugkerende stap vastleggen",
+        "time": "12 minuten",
+        "access": "Eigen acties bewerken vraagt Pro",
+        "intro": "Automatiseer een stap die je zelf al een paar keer hebt uitgevoerd.",
+        "steps": [
+          "Kies één eenvoudige routine, bijvoorbeeld tekst kopiëren voor Obsidian.",
+          "Open de bewerkweergave van een eenvoudige kopieeractie. Maak er een eigen kopie van en geef die een herkenbare naam.",
+          "Bekijk instellingen en stappen. Houd de eerste versie bij één stap en wijzig alleen wat je begrijpt.",
+          "Test op een proefdraft en controleer de uitvoer. Zonder Pro kun je een bestaande actie blijven gebruiken."
+        ],
+        "exercise": "Maak één herkenbare actie voor een wekelijkse stap. Beschrijf daarnaast in gewone taal welke uitgebreidere route je later wilt.",
+        "result": "je kunt uitleggen wat je actie doet en de uitvoer hebt gecontroleerd.",
+        "sources": [
+          "actions",
+          "pro"
+        ]
+      }
+    ]
+  }
+}
