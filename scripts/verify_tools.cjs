@@ -35,9 +35,10 @@ for(const slug of Object.keys(data)){
  assert.equal(setup(slug).boxes[0].checked,true);
  t.boxes[0].checked=false;t.boxes[0].events.change();
  assert.equal(setup(slug).boxes[0].checked,false);
+ const nextTheme=t.root.dataset.theme==='dark'?'light':'dark';
  t.ids.get('theme-toggle').events.click();
- assert.equal(t.root.dataset.theme,'dark');
- assert.equal(setup(slug).root.dataset.theme,'dark');
+ assert.equal(t.root.dataset.theme,nextTheme);
+ assert.equal(setup(slug).root.dataset.theme,nextTheme);
  const corrupt=setup(slug,new Map([['reader-course-'+slug+'-v1','{"bad":1}']]));
  assert.equal(corrupt.boxes.filter(b=>b.checked).length,0);
  const denied=setup(slug,new Map(),true);
