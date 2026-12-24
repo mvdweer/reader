@@ -1,63 +1,88 @@
-# Toolpagina’s onderhouden
+# Minicursussen en toolupdates onderhouden
 
-Controleer Obsidian, Readwise en Drafts eenmaal per week op zaterdagochtend,
-binnen de bestaande Reader-taak in Europe/Amsterdam. De artikelselectie behoudt
-woensdag en zaterdag. Maak geen nieuwe planning.
-Lees dit bestand samen met de bestaande instructies voor de artikelselectie.
+De leesselectie blijft op woensdag- en zaterdagochtend verschijnen via de bestaande
+Reader-taak in Europe/Amsterdam. Controleer toolupdates eenmaal per week, alleen
+op zaterdagochtend. Maak geen nieuwe planning of hostingroute.
 
-## Bronnen en selectie
+## Indeling
+
+- tools.html heet Minicursussen en bevat uitsluitend de drie minicursussen.
+- obsidian.html, readwise.html en drafts.html houden de bestaande functies,
+  lessen, oefeningen en stabiele voortgang-ID’s.
+- obsidian-updates.html, readwise-updates.html en drafts-updates.html hebben
+  bovenaan ruimte voor nieuwe weekoverzichten, daaronder Updates 2026-12,
+  daaronder de bestaande terugblik over drie jaar.
+- De oude gezamenlijke update-URL’s blijven verwijzen naar de eigen updatepagina’s.
+
+## Vaste overzichten niet aanpassen
+
+De bestaande tools.json-velden updates, history, coverageStart en coverageEnd
+vormen de vaste overzichten. updates wordt getoond als Updates 2026-12, inclusief
+alle reeds geselecteerde oudere en ongedateerde wijzigingen. Geen maandfilter,
+geen herindeling naar releasedatum, geen nieuwe uitzonderingsuitleg hierover.
+Verplaats, verwijder of herschrijf deze items niet. Ook de driejaarsbasis blijft
+inhoudelijk ongewijzigd. Bestaande bronverwijzingen blijven behouden. De controle
+scripts/archives.sha256.json bewaakt dit; wijzig deze referentie niet zonder een
+nieuwe expliciete opdracht van de gebruiker.
+
+## Nieuwe weekoverzichten
+
+Open officiële bronnen en voeg uitsluitend relevante, nog niet opgenomen nieuwe
+wijzigingen toe aan weeklyUpdates van de betreffende tool. Dit is een lijst van
+edities met id, date en updates. Voorbeeld van de structuur (niet als lege editie
+opslaan):
+
+```json
+{
+  "id": "2026-W52",
+  "date": "2026-12-26",
+  "updates": ["een of meer volledige updateobjecten, zie onder"]
+}
+```
+
+Gebruik voor id het ISO-weekjaar en ISO-weeknummer van de publicatiedatum.
+De kop wordt automatisch Updates jjjj-mm week weeknummer, bijvoorbeeld
+Updates 2026-12 week 52. De maand hoort bij date; het weeknummer volgt ISO.
+Elke editie moet minstens één update bevatten. Geen relevante nieuwe wijzigingen
+betekent: geen editie toevoegen. Een bestaande editie van dezelfde week kan
+worden aangevuld, niet gedupliceerd. Nieuwere edities komen boven oudere.
+
+Een updateobject bevat kind (major, navigation of fix), version, date (de
+geverifieerde releasedatum, of null als die ontbreekt), title, text, action en
+sources (IDs in de bronverzameling van de tool). Geef de betekenis voor het gebruik
+weer, plus relevante platform-, versie- of abonnementseisen. Zet nieuwe bronnen
+met een unieke ID in sources en overschrijf geen bron-ID uit de vaste overzichten.
+De build zet de grote veranderingen vooraan binnen een weekoverzicht. Behoud het
+onderscheid tussen nieuwe mogelijkheden, menu’s/bediening en kleine verbeteringen.
+
+Werk checkedAt en checkNote per tool alleen bij na inhoudelijke broncontrole.
+Bij volledige zoekuitval blijven de vorige inhoud en datum intact. Een gewijzigde
+controledatum alleen is geen reden voor publicatie. Als niets nieuws is gevonden,
+meld dat kort in de taakuitkomst; maak daarvoor geen leeg weekoverzicht op de site.
+De controledatum van de artikelselectie blijft onafhankelijk van toolcontrole.
+
+## Officiële bronnen
 
 - Obsidian: https://obsidian.md/changelog/ en https://obsidian.md/help/.
-  Onderscheid openbare releases, early access, desktop, mobiel en betaalde diensten.
-- Readwise: https://docs.readwise.io/changelog is het volledige wekelijkse
-  overzicht; https://blog.readwise.io/ biedt grotere productaankondigingen.
-  Onderscheid Reader (volledige documenten), Highlights (markeringen en reviews)
-  en Books. Het oudere https://readwise.io/changelog is niet volledig voor Reader.
+  Onderscheid openbaar en early access, desktop en mobiel, en betaalde diensten.
+- Readwise: https://docs.readwise.io/changelog en https://blog.readwise.io/.
+  Onderscheid Reader, Highlights en Books.
 - Drafts: https://docs.getdrafts.com/changelog/ en https://docs.getdrafts.com/.
-  Gebruik versienummers als releasedatums ontbreken. Verzin geen datums.
-- Open iedere geselecteerde officiële bron. Gebruik eigen Nederlandse tekst,
-  korte samenvattingen en geverifieerde HTTPS-links.
-- Geef voorrang aan nieuwe mogelijkheden met gevolgen voor lezen, schrijven,
-  kennisopbouw en de koppeling met Obsidian.
-- Deel updates redactioneel in als major, navigation of fix. Menuverplaatsingen
-  verdienen een eigen item met de nieuwe plek en, indien geverifieerd, de oude.
-  Herclassificeer reparaties niet als nieuwe functie. Gebruik “docent” en “student”.
-- Schrijf bij elke update wat de gebruiker ermee kan. Vermeld platform,
-  versie, Pro-eisen, uitrol of apparaatbeperkingen waar relevant.
-- Houd belangrijke recente wijzigingen zichtbaar; verwijder verouderde items
-  waar nodig. Presenteer bestaande functies in het functieoverzicht, niet als nieuw.
-- Bewaar stabiele les-ID’s zodat persoonlijke voortgang niet verloren gaat.
-  Werk lessen bij als menupaden veranderen. De oefeningen zijn eigen suggesties.
-- Werk checkedAt per tool alleen bij na een geslaagde inhoudelijke controle.
-  Noteer onbereikbare bronnen in checkNote; laat bij volledige zoekuitval de vorige
-  inhoud en datum intact. De datum van de artikelselectie staat los van toolcontrole.
+  Gebruik versienummers als releasedatums ontbreken; verzin geen datums.
+
+Open en lees elke geselecteerde bron. Schrijf korte eigen Nederlandse tekst met
+geverifieerde HTTPS-bronlinks. Geef voorrang aan lezen, schrijven, kennisopbouw
+en de koppeling met Obsidian. Gebruik docent en student. Presenteer toekomstige
+plannen niet als al beschikbare functies. Houd les-ID’s stabiel als lessen later
+op verzoek worden aangepast.
 
 ## Bouwen en publiceren
 
-Werk tools.json bij en voer python3 scripts/build.py uit. Controleer met
-node scripts/verify.cjs index.html, node scripts/verify_tools.cjs en
+Voer python3 scripts/build.py uit, node scripts/verify.cjs index.html,
+node scripts/verify_tools.cjs en
 python3 -m unittest discover -s scripts -p 'test_*.py' -v.
 Publiceer via de bestaande GitHub/Antagonist-route en alleen bij inhoudelijke
-wijzigingen. Wijzigingen uitsluitend aan een controledatum vragen geen publicatie.
-Controleer na afloop alle zeven publieke pagina’s. Geef aan wanneer lokale
-synchronisatie door ontbrekende computerverbinding niet kon worden uitgevoerd.
-
-De homepage en drie toolpagina’s worden gebouwd en gecontroleerd door dezelfde
-workflow. Geen wijzigingen aan hostingdoel, secrets of planning zijn nodig.
-
-## Historische basis en wekelijkse aanvullingen
-
-De eerste opzet behandelt 24 december 2023 tot en met 24 december 2026.
-tools.json bevat hiervoor history, coverageStart en coverageEnd per tool.
-Bewaar dit als historische basis. Vul nieuwe weken aan in updates met datum of
-versie, categorie, betekenis voor de gebruiker en een officiële bron. Verplaats
-oudere relevante updates later naar history; gooi de driejaarsbasis niet weg.
-Geef wekelijks kort aan welke grote veranderingen, menuwijzigingen en relevante
-reparaties zijn toegevoegd. Meld ook wanneer er geen relevante nieuwe wijzigingen
-zijn. Neem geen toekomstige plannen op als al beschikbare functies.
-
-
-De updateoverzichten blijven rechtstreeks bereikbaar vanaf tools.html:
-- tools-updates-drie-jaar.html: historische basis en recente releases.
-- tools-updates-laatste-maand.html: gedateerde wijzigingen in de laatste kalendermaand; ongedateerde releases staan apart.
-Behoud beide overzichten naast de functiepagina’s en minicursussen.
+wijzigingen. scripts/deploy.py bevat de expliciete lijst van tien HTML-pagina’s.
+Alle tien worden na publicatie via HTTPS vergeleken. Meld ontbrekende lokale
+synchronisatie als de projectcomputer niet beschikbaar is; de bestaande GitHub-
+fallback blijft bruikbaar. Geen nieuwe website, repository of planning maken.
