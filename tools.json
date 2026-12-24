@@ -4,7 +4,7 @@
     "checkedAt": "2026-12-24",
     "intro": "Van losse notities naar samenhang. Lees welke veranderingen ertoe doen, vind verplaatste menu’s terug en probeer functies met je eigen aantekeningen.",
     "start": "Wil je meer verbanden leggen? Begin bij les 2. Gebruik je Obsidian intensief, bekijk dan eerst de menuwijzigingen van versie 1.16.",
-    "checkNote": "Gecontroleerd: de openbare desktop- en mobiele release 1.16 van 22 december 2026 en de officiële handleidingen. Bases is een bestaande functie, geen nieuwe introductie in deze editie.",
+    "checkNote": "Gecontroleerd: de openbare desktop- en mobiele release 1.16 van 22 december 2026 en de officiële handleidingen. Bases is een bestaande functie, geen nieuwe introductie in deze editie. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold.",
     "sources": {
       "desktop": {
         "label": "Desktop 1.16 · 22 december 2026",
@@ -29,6 +29,50 @@
       "changelog": {
         "label": "Alle Obsidian updates",
         "url": "https://obsidian.md/changelog/"
+      },
+      "v15": {
+        "label": "1.5 · december 2023",
+        "url": "https://obsidian.md/changelog/2023-12-26-desktop-v1.5.3/"
+      },
+      "v16": {
+        "label": "1.6 · juni 2024",
+        "url": "https://obsidian.md/changelog/2024-06-07-desktop-v1.6.2/"
+      },
+      "v17": {
+        "label": "1.7 · oktober 2024",
+        "url": "https://obsidian.md/changelog/2024-10-16-desktop-v1.7.4/"
+      },
+      "clipper": {
+        "label": "Web Clipper · november 2024",
+        "url": "https://obsidian.md/blog/save-the-web/"
+      },
+      "v18": {
+        "label": "1.8 · januari 2025",
+        "url": "https://obsidian.md/changelog/2025-01-30-desktop-v1.8.3/"
+      },
+      "v19": {
+        "label": "Bases publiek · augustus 2025",
+        "url": "https://obsidian.md/changelog/2025-08-18-desktop-v1.9.10/"
+      },
+      "v110": {
+        "label": "1.10 · november 2025",
+        "url": "https://obsidian.md/changelog/2025-11-11-desktop-v1.10.3/"
+      },
+      "v111": {
+        "label": "1.11 mobiel · januari 2026",
+        "url": "https://obsidian.md/changelog/2026-01-12-mobile-v1.11.4/"
+      },
+      "v112": {
+        "label": "1.12 · februari 2026",
+        "url": "https://obsidian.md/changelog/2026-02-27-desktop-v1.12.4/"
+      },
+      "v113": {
+        "label": "1.13 · juli 2026",
+        "url": "https://obsidian.md/changelog/2026-07-30-desktop-v1.13.4/"
+      },
+      "v114": {
+        "label": "1.14 · oktober 2026",
+        "url": "https://obsidian.md/changelog/2026-10-05-desktop-v1.14.4/"
       }
     },
     "updates": [
@@ -147,6 +191,22 @@
         "sources": [
           "mobile"
         ]
+      },
+      {
+        "name": "Web Clipper",
+        "use": "Bewaar een webbron direct als Markdown in je vault.",
+        "access": "Gratis browserextensie; templates naar wens",
+        "sources": [
+          "clipper"
+        ]
+      },
+      {
+        "name": "Kanban in Bases",
+        "use": "Schuif bronnen of taken tussen statuskolommen.",
+        "access": "Ingebouwd vanaf 1.14",
+        "sources": [
+          "v114"
+        ]
       }
     ],
     "lessons": [
@@ -221,15 +281,232 @@
         "sources": [
           "bases"
         ]
+      },
+      {
+        "id": "webbron",
+        "title": "Een webbron via Web Clipper verwerken",
+        "time": "10 minuten",
+        "access": "Obsidian Web Clipper",
+        "intro": "Een directe route naar Obsidian is een alternatief als je een bron daar meteen wilt verwerken.",
+        "steps": [
+          "Installeer de officiële Web Clipper voor je browser en open één publiek artikel.",
+          "Open de extensie en kies de vault en doelmap voor je bronnotitie.",
+          "Controleer titel, URL en de tekst die je wilt bewaren. Sla de bron op.",
+          "Open de notitie in Obsidian en schrijf boven de opgeslagen inhoud je eigen leesvraag en conclusie."
+        ],
+        "exercise": "Bewaar één artikel en schrijf één eigen gedachte die verder gaat dan de samenvatting.",
+        "result": "je de oorspronkelijke bron én je eigen verwerking kunt terugvinden.",
+        "sources": [
+          "clipper"
+        ]
       }
-    ]
+    ],
+    "history": [
+      {
+        "year": 2023,
+        "date": "2023-12-26",
+        "version": "1.5 · desktop",
+        "kind": "major",
+        "topic": "Schrijven",
+        "title": "Tabellen rechtstreeks bewerken",
+        "text": "Een vernieuwde tabel-editor laat rijen en kolommen makkelijker toevoegen, sorteren en verplaatsen; de opslag blijft Markdown.",
+        "action": "Probeer een kleine vergelijking van twee onderwijsaanpakken.",
+        "sources": [
+          "v15"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-06-07",
+        "version": "1.6 · desktop",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Vaultprofiel en Sync-menu",
+        "text": "De vaultnaam blijft zichtbaar in de zijbalk. De Sync-statusknop opent het Sync-menu; het activiteitenlog heeft een eigen opdracht.",
+        "action": "Handig als je tussen werk- en privévault wisselt; Sync vraagt een abonnement.",
+        "sources": [
+          "v16"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-10-16",
+        "version": "1.7 · desktop",
+        "kind": "major",
+        "topic": "Schrijven",
+        "title": "Bewerken in een paginavoorbeeld",
+        "text": "Je kunt tekst aanpassen vanuit het voorbeeldvenster van een gelinkte notitie.",
+        "action": "Werk een verband bij zonder je huidige notitie te verlaten.",
+        "sources": [
+          "v17"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-10-16",
+        "version": "1.7 · desktop",
+        "kind": "major",
+        "topic": "Synchroniseren",
+        "title": "Sync History over je hele vault",
+        "text": "Een nieuwe geschiedenisweergave toont wijzigingen verspreid over de vault.",
+        "action": "Relevant bij samenwerken via de betaalde dienst Sync.",
+        "sources": [
+          "v17"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-11-11",
+        "version": "Web Clipper",
+        "kind": "major",
+        "topic": "Verzamelen",
+        "title": "Webpagina’s bewaren als Markdown",
+        "text": "Een browserextensie laat pagina’s en markeringen naar je vault opslaan, met instelbare templates.",
+        "action": "Gebruik dit als directe route van webbron naar bronnotitie.",
+        "sources": [
+          "clipper"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-01-30",
+        "version": "1.8 · desktop",
+        "kind": "major",
+        "topic": "Lezen",
+        "title": "Web viewer en lokale afbeeldingen",
+        "text": "Een core plugin opent externe links binnen Obsidian. Een aparte opdracht downloadt extern ingesloten afbeeldingen naar je vault.",
+        "action": "Verken Web viewer voor onderzoek; zet de plugin eerst aan.",
+        "sources": [
+          "v18"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-08-18",
+        "version": "1.9.10 · publiek",
+        "kind": "major",
+        "topic": "Organiseren",
+        "title": "Bases: overzichten van je eigen notities",
+        "text": "Bases biedt databaseachtige weergaven op basis van bestanden en properties, zonder de Markdownopslag te vervangen.",
+        "action": "Begin met de leeslijst uit les 4.",
+        "sources": [
+          "v19"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-08-18",
+        "version": "1.9.10 · desktop",
+        "kind": "navigation",
+        "topic": "Compatibiliteit",
+        "title": "Oude namen voor properties vervallen",
+        "text": "tag, alias en cssclass worden niet meer ondersteund. Gebruik tags, aliases en cssclasses als lijsten; Format converter helpt oudere gegevens aanpassen.",
+        "action": "Controleer oude templates als tags of aliases niet meer worden herkend.",
+        "sources": [
+          "v19"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-11-11",
+        "version": "1.10.3 · desktop",
+        "kind": "major",
+        "topic": "Organiseren",
+        "title": "Bases: groeperen, totalen en lijstweergave",
+        "text": "Je kunt gegevens groeperen en kolommen samenvatten. De lijstweergave komt erbij; kaarten op een landkaart vragen de officiële Maps-communityplugin.",
+        "action": "Groepeer een leeslijst op onderwerp in plaats van alleen op bestandsnaam.",
+        "sources": [
+          "v110"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-11-11",
+        "version": "1.10.3 · desktop",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Eén opdracht voor licht en donker",
+        "text": "Use light mode en Use dark mode zijn vervangen door Toggle light/dark mode.",
+        "action": "Pas een oude sneltoets aan als die niets meer doet.",
+        "sources": [
+          "v110"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-01-12",
+        "version": "1.11 · mobiel",
+        "kind": "major",
+        "topic": "Verzamelen",
+        "title": "Widgets, Siri en Shortcuts",
+        "text": "Mobiele widgets en Siri/Shortcuts maken vastleggen en openen van notities toegankelijker.",
+        "action": "Kies één snelle ingang voor een dagelijkse aantekening.",
+        "sources": [
+          "v111"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-02-27",
+        "version": "1.12 · desktop",
+        "kind": "major",
+        "topic": "Automatiseren",
+        "title": "Obsidian CLI",
+        "text": "Een opdrachtregelinterface kan Obsidian aansturen voor scripts en koppelingen.",
+        "action": "Een vervolgstap voor automatisering; voor gewoon noteren niet nodig.",
+        "sources": [
+          "v112"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-02-27",
+        "version": "1.12 · desktop",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Vaultbeheer krijgt een andere naam",
+        "text": "De eerdere ingang Change vault heet Manage vaults. Er zijn daarnaast aparte opdrachten om te wisselen of een vault te openen.",
+        "action": "Zoek naar Manage vaults als je de oude ingang kwijt bent.",
+        "sources": [
+          "v112"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-07-30",
+        "version": "1.13 · desktop",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Instellingen zoeken in een nieuw venster",
+        "text": "Settings krijgt zoeken en toetsenbordnavigatie. Een deel van de instellingen verhuist naar Interface.",
+        "action": "Zoek op de naam van een instelling voordat je door alle categorieën bladert.",
+        "sources": [
+          "v113"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-10-05",
+        "version": "1.14 · desktop",
+        "kind": "major",
+        "topic": "Organiseren",
+        "title": "Kanban in Bases en losse Markdownbestanden",
+        "text": "Bases krijgt kolommen met verplaatsbare kaarten. Je kunt ook bestanden buiten je vault openen; daarvoor is de nieuwste installer nodig.",
+        "action": "Probeer leesstatussen als kolommen, of open één los .md-bestand.",
+        "sources": [
+          "v114"
+        ]
+      }
+    ],
+    "coverageStart": "2023-12-24",
+    "coverageEnd": "2026-12-24"
   },
   "readwise": {
     "name": "Readwise",
     "checkedAt": "2026-12-24",
     "intro": "Meer doen met wat je leest. Ontdek Reader voor je leeswerk en Highlights voor het terughalen van ideeën, met een route naar je eigen notities in Obsidian. Reader bevat de volledige documenten; Highlights verzamelt je markeringen voor herhaling en export.",
     "start": "Lees één artikel in Reader, markeer één belangrijk idee en schrijf er je eigen reactie bij. Dat is het vertrekpunt van les 1 en 2.",
-    "checkNote": "Gecontroleerd: het wekelijkse changelog tot en met 18 december 2026, de grote productupdate van 7 augustus en de documentatie. Het oudere overzicht op readwise.io/changelog bevat niet alle Reader-updates. Books is een aparte uitbreiding.",
+    "checkNote": "Gecontroleerd: het wekelijkse changelog tot en met 18 december 2026, de grote productupdate van 7 augustus en de documentatie. Het oudere overzicht op readwise.io/changelog bevat niet alle Reader-updates. Books is een aparte uitbreiding. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold.",
     "sources": {
       "weekly": {
         "label": "Wekelijks changelog",
@@ -270,6 +547,34 @@
       "audio": {
         "label": "Tekst laten voorlezen",
         "url": "https://docs.readwise.io/reader/docs/faqs/text-to-speech"
+      },
+      "jan24": {
+        "label": "Update #7 · januari 2024",
+        "url": "https://blog.readwise.io/update-jan2024/"
+      },
+      "apr24": {
+        "label": "Update #8 · april 2024",
+        "url": "https://blog.readwise.io/update-april2024/"
+      },
+      "jul24": {
+        "label": "Update #9 · juli 2024",
+        "url": "https://blog.readwise.io/update-july2024/"
+      },
+      "oct24": {
+        "label": "Update #10 · oktober 2024",
+        "url": "https://blog.readwise.io/update-oct2024/"
+      },
+      "jan25": {
+        "label": "Update #11 · januari 2025",
+        "url": "https://blog.readwise.io/update-jan2025/"
+      },
+      "jun25": {
+        "label": "Update #12 · juni 2025",
+        "url": "https://blog.readwise.io/update-june2025/"
+      },
+      "dec25": {
+        "label": "Update #13 · december 2025",
+        "url": "https://blog.readwise.io/update-dec2025/"
       }
     },
     "updates": [
@@ -418,6 +723,30 @@
         "sources": [
           "export"
         ]
+      },
+      {
+        "name": "Podcasttranscripten",
+        "use": "Markeer ideeën in een opgeslagen podcasttranscript.",
+        "access": "Reader; transcriptbeschikbaarheid verschilt",
+        "sources": [
+          "dec25"
+        ]
+      },
+      {
+        "name": "Audio Reviews",
+        "use": "Beluister je markeringen tijdens een review.",
+        "access": "Highlights; Daily en Themed Reviews",
+        "sources": [
+          "jun25"
+        ]
+      },
+      {
+        "name": "PDF Clean View en EPUB’s",
+        "use": "Lees lange stukken met aanpasbare tekst en boekgerichte weergave.",
+        "access": "Reader; documentkwaliteit blijft bepalend",
+        "sources": [
+          "jun25"
+        ]
       }
     ],
     "lessons": [
@@ -529,15 +858,246 @@
         "sources": [
           "global"
         ]
+      },
+      {
+        "id": "luisteren",
+        "title": "Een lang stuk lezen of beluisteren",
+        "time": "8 minuten",
+        "access": "Reader; PDF met bruikbare tekst",
+        "intro": "Onderzoek welke leesvorm je helpt om je aandacht vast te houden.",
+        "steps": [
+          "Open een PDF of EPUB dat je al in Reader hebt opgeslagen.",
+          "Vergelijk bij een PDF de originele weergave met de tekstweergave.",
+          "Start tekst-naar-spraak op je huidige positie. Bij een EPUB in long-form weergave vind je Listen using text-to-speech in het actiemenu rechtsonder.",
+          "Lees of luister enkele minuten en markeer daarna één passage die je wilt verwerken."
+        ],
+        "exercise": "Vergelijk twee minuten lezen met twee minuten luisteren. Kies één vorm voor dit document.",
+        "result": "je weet hoe je terugkeert naar de tekst en je markeringen.",
+        "sources": [
+          "audio",
+          "jun25"
+        ]
       }
-    ]
+    ],
+    "history": [
+      {
+        "year": 2024,
+        "date": "2024-01-28",
+        "version": "Reader #7",
+        "kind": "major",
+        "topic": "Lezen",
+        "title": "Bladzijden in plaats van eindeloos scrollen",
+        "text": "Pagination maakt lezen per pagina mogelijk. Er komt ook een Windows-app en een aanpasbaar e-mailadres voor nieuwsbrieven.",
+        "action": "Probeer paginaweergave bij een langer artikel of boek.",
+        "sources": [
+          "jan24"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-04-06",
+        "version": "Reader #8",
+        "kind": "major",
+        "topic": "Verzamelen",
+        "title": "RSS-mappen en vastgepinde feeds",
+        "text": "De webzijbalk krijgt mappen en vast te pinnen feeds.",
+        "action": "Maak één map voor vaste onderwijsbronnen.",
+        "sources": [
+          "apr24"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-04-06",
+        "version": "Reader #8",
+        "kind": "major",
+        "topic": "Lezen",
+        "title": "Voorlezen op web en desktop",
+        "text": "Tekst-naar-spraak wordt beschikbaar buiten de mobiele app; ook zoeken in volledige teksten wordt verbeterd.",
+        "action": "Luister naar een bewaard artikel terwijl je een korte wandeling maakt.",
+        "sources": [
+          "apr24"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-04-06",
+        "version": "Reader #8",
+        "kind": "major",
+        "topic": "Verwerken",
+        "title": "Eigen samenvattingen en PDF-metadata",
+        "text": "Je kunt samenvattingsprompts aanpassen. Onderzoekspublicaties krijgen waar mogelijk automatisch betere titel- en auteursgegevens.",
+        "action": "Controleer nog steeds of de gevonden metadata klopt.",
+        "sources": [
+          "apr24"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-07-16",
+        "version": "Reader #9",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Mobiele zijbalken voor feeds en tags",
+        "text": "RSS-mappen en afzonderlijke feeds worden mobiel bereikbaar via de zijbalk. Ook Library krijgt een zijbalk.",
+        "action": "Gebruik de zijbalk om tussen je onderwerpen te wisselen.",
+        "sources": [
+          "jul24"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-07-16",
+        "version": "Reader #9",
+        "kind": "major",
+        "topic": "Verwerken",
+        "title": "Ghostreader-prompts aanpassen en markeringen wijzigen",
+        "text": "Eigen prompts worden mogelijk; bestaande markeringen kunnen worden vergroot of verkleind.",
+        "action": "Maak een prompt voor een concrete leesvraag in plaats van alleen een samenvatting.",
+        "sources": [
+          "jul24"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-10-31",
+        "version": "Reader #10",
+        "kind": "major",
+        "topic": "Lezen",
+        "title": "Naar Kindle sturen en verwijderde stukken herstellen",
+        "text": "Documenten kunnen los of als digest naar Kindle. Verwijderde documenten belanden eerst in een prullenbak.",
+        "action": "Let op: markeringen die je op Kindle maakt synchroniseren bij deze route niet automatisch terug.",
+        "sources": [
+          "oct24"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-01-30",
+        "version": "Reader #11 / Highlights",
+        "kind": "major",
+        "topic": "Terugvinden",
+        "title": "Chat With Highlights en Apple Notes-export",
+        "text": "Je kunt vragen stellen over je markeringen en die ook naar Apple Notes exporteren. Reader krijgt betere YouTube-transcripten en export van volledige artikelteksten.",
+        "action": "Handig om een oud idee terug te vinden; Highlights-chat doorzoekt markeringen.",
+        "sources": [
+          "jan25"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-06-19",
+        "version": "Reader #12",
+        "kind": "major",
+        "topic": "Lezen",
+        "title": "Nieuwe EPUB-ervaring en PDF Clean View",
+        "text": "EPUB’s krijgen een eigen interface voor langere teksten. PDF’s krijgen een betere tekstweergave om te lezen, markeren en beluisteren.",
+        "action": "Vergelijk de originele PDF met de tekstweergave bij een lastig artikel.",
+        "sources": [
+          "jun25"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-06-19",
+        "version": "Highlights in update #12",
+        "kind": "major",
+        "topic": "Herhalen",
+        "title": "Audio Reviews en AI Themed Reviews",
+        "text": "Je kunt reviews beluisteren en met een onderwerp een thematische review samenstellen.",
+        "action": "Maak bijvoorbeeld een review over kennisontwikkeling en kies bewust of je AI-selectie wilt gebruiken.",
+        "sources": [
+          "jun25"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-03",
+        "version": "Reader #13",
+        "kind": "major",
+        "topic": "Lezen",
+        "title": "Tabletweergave en beter offline lezen",
+        "text": "Tablets krijgen onder meer twee kolommen en betere zijbalken. Offline downloads krijgen een eigen overzicht in Account.",
+        "action": "Controleer vóór een reis of de gewenste documenten gedownload zijn.",
+        "sources": [
+          "dec25"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-03",
+        "version": "Reader #13",
+        "kind": "major",
+        "topic": "Verzamelen",
+        "title": "Podcasttranscripten en Zapier",
+        "text": "Opgeslagen podcastafleveringen kunnen een markeerbaar transcript krijgen. Zapier verbindt Reader en Readwise met andere diensten.",
+        "action": "Verwerk één idee uit een podcast zoals je een artikel verwerkt.",
+        "sources": [
+          "dec25"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-03",
+        "version": "Ghostreader v3 · web",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Van losse prompts naar een chatgesprek",
+        "text": "Ghostreader krijgt op web een chatinterface met vervolgvragen en verwijzingen naar tekst.",
+        "action": "Vraag door op één passage en lees de bron erbij.",
+        "sources": [
+          "dec25"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-08-07",
+        "version": "Readwise 2.0 · mobiel",
+        "kind": "major",
+        "topic": "Herhalen",
+        "title": "De Highlights-app opnieuw opgebouwd",
+        "text": "De mobiele Readwise-app krijgt een nieuw ontwerp, beter zoeken en nieuwe manieren van vastleggen.",
+        "action": "Bekijk opnieuw hoe je markeringen terugvindt en herhaalt.",
+        "sources": [
+          "august"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-08-07",
+        "version": "Reader #14 · mobiel",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Mobiele chat en een optionele nieuwe werkbalk",
+        "text": "Chatten met een document komt naar mobiel; de werkbalk wordt hiervoor vernieuwd.",
+        "action": "Zoek de chat bij je huidige document; de nieuwe werkbalk was bij introductie optioneel.",
+        "sources": [
+          "august"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-08-07",
+        "version": "Reader #14",
+        "kind": "major",
+        "topic": "Terugvinden",
+        "title": "Better Search, Quick Lookup en MCP/CLI",
+        "text": "Zoeken wordt consistenter tussen apparaten. Quick Lookup geeft contextuele woorduitleg op mobiel; MCP/CLI opent mogelijkheden voor externe koppelingen.",
+        "action": "Probeer eerst een bekende bron met een paar kenmerkende woorden terug te vinden.",
+        "sources": [
+          "august"
+        ]
+      }
+    ],
+    "coverageStart": "2023-12-24",
+    "coverageEnd": "2026-12-24"
   },
   "drafts": {
     "name": "Drafts",
     "checkedAt": "2026-12-24",
     "intro": "Vang een gedachte op en beslis daarna wat je ermee doet. Ontdek hoe tags, acties en werkruimtes een bruikbare tussenstap maken voor je schrijfwerk.",
     "start": "Begin met één gedachte en één eenvoudige actie, zoals kopiëren. Werk daarna toe naar een eigen werkruimte of automatisering. Les 1 en 3 vormen samen een korte start.",
-    "checkNote": "Gecontroleerd: de officiële release notes (bovenaan versie 56.0.2) en de gebruikershandleiding. De release notes noemen bij deze versies geen publicatiedatum. Daarom vermelden we de versie en geen verzonnen releasedatum. De controledatum is 24 december 2026.",
+    "checkNote": "Gecontroleerd: de officiële release notes (bovenaan versie 56.0.2) en de gebruikershandleiding. De release notes noemen bij deze versies geen publicatiedatum. Daarom vermelden we de versie en geen verzonnen releasedatum. De controledatum is 24 december 2026. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold.",
     "sources": {
       "releases": {
         "label": "Officiële release notes",
@@ -578,6 +1138,42 @@
       "flags": {
         "label": "Tags en vlaggen",
         "url": "https://docs.getdrafts.com/docs/drafts/tagging"
+      },
+      "v44": {
+        "label": "44 · april 2024",
+        "url": "https://forums.getdrafts.com/t/drafts-44-released-google-gemini-anthropic-claude-open-to-match/15005"
+      },
+      "v45": {
+        "label": "45 · september 2024",
+        "url": "https://forums.getdrafts.com/t/drafts-45-released-ready-for-new-os-updates-control-center-integration/15421"
+      },
+      "v46": {
+        "label": "46 · december 2024",
+        "url": "https://forums.getdrafts.com/t/drafts-46-released-text-to-speech-background-actions/15670"
+      },
+      "v47": {
+        "label": "47 · januari 2025",
+        "url": "https://forums.getdrafts.com/t/drafts-47-released-action-configuration-shortcuts-scripting/15770"
+      },
+      "v48": {
+        "label": "48 · september 2025",
+        "url": "https://forums.getdrafts.com/t/drafts-48-released-ready-for-os-26-on-device-ai/16237"
+      },
+      "v49": {
+        "label": "49 · december 2025",
+        "url": "https://forums.getdrafts.com/t/drafts-49-0-released-editor-updates-todoist-api-changes/16417"
+      },
+      "v50": {
+        "label": "50 · januari 2026",
+        "url": "https://forums.getdrafts.com/t/drafts-50-released-shortcuts-revisited-applescript-improved/16493"
+      },
+      "v52": {
+        "label": "52 · mei 2026",
+        "url": "https://forums.getdrafts.com/t/drafts-52-is-out-advanced-data-protection-support-and-more/16752"
+      },
+      "v54": {
+        "label": "54 · september 2026",
+        "url": "https://forums.getdrafts.com/t/drafts-54-released-os-27-ready-chat-console-improved-dictation/16991"
       }
     },
     "updates": [
@@ -723,6 +1319,22 @@
         "sources": [
           "releases"
         ]
+      },
+      {
+        "name": "Read Selection",
+        "use": "Luister naar een concept om je eigen formuleringen te beoordelen.",
+        "access": "Voorleesfunctie vanaf 46",
+        "sources": [
+          "v46"
+        ]
+      },
+      {
+        "name": "Instelbare acties",
+        "use": "Pas opties van geschikte acties aan via Configure.",
+        "access": "Actie moet configuratiewaarden aanbieden",
+        "sources": [
+          "v47"
+        ]
       }
     ],
     "lessons": [
@@ -840,6 +1452,153 @@
           "pro"
         ]
       }
-    ]
+    ],
+    "history": [
+      {
+        "year": 2024,
+        "date": "2024-04-23",
+        "version": "44",
+        "kind": "major",
+        "topic": "Automatiseren",
+        "title": "Meer AI-diensten in acties",
+        "text": "Acties krijgen integratiemogelijkheden voor Gemini en Claude, naast de bestaande OpenAI-koppeling.",
+        "action": "Relevant voor eigen acties; kies een dienst bewust en controleer eventuele API-kosten.",
+        "sources": [
+          "v44"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-04-23",
+        "version": "44",
+        "kind": "navigation",
+        "topic": "Terugvinden",
+        "title": "Direct naar een zoektreffer",
+        "text": "Open to Match in het contextmenu opent een draft bij een specifieke zoektreffer.",
+        "action": "Handig als één lange tekst meerdere keren hetzelfde begrip bevat.",
+        "sources": [
+          "v44"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-09-12",
+        "version": "45 · iOS 18",
+        "kind": "major",
+        "topic": "Vastleggen",
+        "title": "Ingangen vanuit Control Center",
+        "text": "Je kunt Drafts-opdrachten via Control Center of de toegang op het toegangsscherm bereikbaar maken.",
+        "action": "Kies één snelle ingang voor een nieuwe gedachte; beschikbaarheid hangt van systeem en functie af.",
+        "sources": [
+          "v45"
+        ]
+      },
+      {
+        "year": 2024,
+        "date": "2024-12-11",
+        "version": "46",
+        "kind": "major",
+        "topic": "Lezen",
+        "title": "Eigen voorleesfunctie en achtergrondacties",
+        "text": "Read Selection laat tekst voorlezen. Shortcuts kan geschikte acties op de achtergrond uitvoeren; acties die invoer vragen zijn daarvoor ongeschikt.",
+        "action": "Laat een concepttekst voorlezen om onhandige zinnen te horen.",
+        "sources": [
+          "v46"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-01-27",
+        "version": "47",
+        "kind": "major",
+        "topic": "Automatiseren",
+        "title": "Acties configureren zonder scripts te wijzigen",
+        "text": "Acties kunnen instelbare waarden aanbieden. Configure in het contextmenu maakt die later aanpasbaar.",
+        "action": "Handig bij acties met een doelmap of voorkeursinstelling.",
+        "sources": [
+          "v47"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-09-10",
+        "version": "48 · OS 26",
+        "kind": "major",
+        "topic": "Verwerken",
+        "title": "Lokale AI in acties",
+        "text": "Drafts kan via acties de lokale Apple-modellen gebruiken op ondersteunde OS 26-apparaten.",
+        "action": "Een mogelijkheid voor kleine taken zoals tags voorstellen; geen vereiste voor de basiscursus.",
+        "sources": [
+          "v48"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-09-10",
+        "version": "48 · iOS",
+        "kind": "navigation",
+        "topic": "Bediening",
+        "title": "Werkruimte- en actiegroepbalk worden menu’s",
+        "text": "De eerdere Workspace Bar en Action Group Bar verdwijnen en krijgen een selectiemenu als vervanging. Op iPhone verhuist tagzichtbaarheid naar het instellingenmenu rechtsonder.",
+        "action": "Dit verklaart waarom oude schermvoorbeelden er anders uitzien.",
+        "sources": [
+          "v48"
+        ]
+      },
+      {
+        "year": 2025,
+        "date": "2025-12-13",
+        "version": "49",
+        "kind": "major",
+        "topic": "Schrijven",
+        "title": "Optionele Modern editor",
+        "text": "Een nieuwe editor ondersteunt de uitgebreidere Writing Tools-interface op geschikte Apple Intelligence-apparaten. De modus is aanvankelijk optioneel.",
+        "action": "Probeer dit alleen als je die schrijffuncties wilt; bewaar je vertrouwde instelling als die beter werkt.",
+        "sources": [
+          "v49"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-01-20",
+        "version": "50",
+        "kind": "major",
+        "topic": "Automatiseren",
+        "title": "Veel uitgebreidere Shortcuts en AppleScript",
+        "text": "Shortcuts krijgt meer dan vijftig acties en fijnmaziger opdrachten. AppleScript op Mac kan meer met drafts, acties en workspaces.",
+        "action": "Verken een kleine routine, zoals tekst aan een vaste notitie toevoegen.",
+        "sources": [
+          "v50"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-05-14",
+        "version": "52",
+        "kind": "major",
+        "topic": "Synchroniseren",
+        "title": "Nieuwe opslag en ondersteuning voor ADP",
+        "text": "Bij Advanced Data Protection kunnen nieuwe tekstinhoud, versie-inhoud en actielogs versleuteld synchroniseren. Metadata valt hier niet onder; oude inhoud migreert niet automatisch.",
+        "action": "Voor onderlinge synchronisatie moeten alle gebruikte apparaten Drafts 52 of nieuwer draaien.",
+        "sources": [
+          "v52"
+        ]
+      },
+      {
+        "year": 2026,
+        "date": "2026-09-11",
+        "version": "54 · OS 27",
+        "kind": "major",
+        "topic": "Verwerken",
+        "title": "Chat Console en vernieuwd dicteren",
+        "text": "Chat Console werkt met Pro en ondersteunde Apple Intelligence-apparaten. Dicteren krijgt op OS 27 onder meer eigen woordenlijsten en achtergrondgebruik.",
+        "action": "Voeg terugkerende vaktermen aan je dicteerwoordenlijst toe.",
+        "sources": [
+          "v54"
+        ]
+      }
+    ],
+    "coverageStart": "2023-12-24",
+    "coverageEnd": "2026-12-24"
   }
 }
