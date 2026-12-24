@@ -62,7 +62,7 @@ class ToolPageTests(unittest.TestCase):
             for lesson in tool["lessons"]:
                 self.assertIn('data-lesson="' + lesson["id"] + '"', content)
                 self.assertTrue(lesson["steps"] and lesson["exercise"] and lesson["result"])
-            for item in tool["updates"] + tool["features"] + tool["lessons"]:
+            for item in tool["history"] + tool["updates"] + tool["features"] + tool["lessons"]:
                 self.assertTrue(item["sources"])
                 for source in item["sources"]:
                     self.assertIn(source, tool["sources"])
