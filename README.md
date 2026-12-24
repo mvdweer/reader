@@ -9,10 +9,13 @@ GitHub bewaart de broncode: https://github.com/mvdweer/reader.
 ```sh
 python3 scripts/build.py
 node scripts/verify.cjs index.html
-python3 -m unittest discover -s scripts -p 'test_deploy.py' -v
+python3 -m unittest discover -s scripts -p 'test_*.py' -v
+node scripts/verify_tools.cjs
 ```
 
-De website is zelfstandig: alleen de gebouwde `index.html` hoeft naar de webserver.
+De website bestaat uit vier zelfstandige pagina’s: `index.html`, `obsidian.html`,
+`readwise.html` en `drafts.html`. De build maakt deze uit de templates en JSON.
+De publicatie uploadt uitsluitend deze vier HTML-bestanden.
 Bouwen of publiceren wijzigt de controledatum niet. Werk `checkedAt` alleen bij
 na inhoudelijke broncontrole. Houd de lokale `reader-site/index.html` ook actueel.
 
@@ -48,7 +51,7 @@ in deze openbare handleiding.
 
 4. Start **Actions → Reader controleren en publiceren → Run workflow** op `main`.
    Controleer het logboek en daarna het doeladres. Het script gebruikt FTPES
-   op poort 21, controleert TLS-certificaten en uploadt alleen `index.html`.
+   op poort 21, controleert TLS-certificaten en uploadt alleen de vier gebouwde HTML-pagina’s.
    Eerst bewijst een tijdelijk controlebestand dat de FTP-map overeenkomt met
    de HTTPS-documentmap. Er worden geen andere websitebestanden verwijderd.
    Na upload moeten de bytes van de publieke homepage overeenkomen.
@@ -69,3 +72,21 @@ inhoudelijke wijziging en een nieuwe gecontroleerde publicatie.
 - [Apart FTP-account en beginmap](https://help.antagonist.nl/hc/nl/articles/8524068350865-Hoe-kan-ik-FTP-accounts-aanmaken)
 - [Het actuele servernummer opzoeken](https://help.antagonist.nl/hc/nl/articles/8523795417105-Op-welke-server-zit-ik)
 - [GitHub Actions Secrets](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
+
+## Tools en minicursussen
+
+`tools.json` bevat de bronverwijzingen, geselecteerde updates, functies en lessen.
+`tools-template.html` en `scripts/build_tools.py` maken de toolpagina’s.
+Het lezen van lessen werkt ook zonder JavaScript. Filters, donkere weergave en
+cursusvoortgang werken in de browser. Voortgang blijft op het gebruikte apparaat.
+Zie [TOOLS_UPDATE.md](TOOLS_UPDATE.md) voor de redactionele onderhoudsafspraken.
+
+Na een wijziging publiceert de bestaande workflow vier pagina’s. Alle uploads
+worden eerst via FTPS teruggelezen voordat publieke bestandsnamen veranderen;
+de homepage komt als laatste. Daarna worden de vier HTTPS-pagina’s vergeleken.
+De gegenereerde toolpagina’s hoeven niet afzonderlijk in Git bewaard te worden.
+
+De eerste toolopzet bevat een terugblik van 24 december 2023 tot en met
+24 december 2026, met 42 geselecteerde veranderingen en 18 korte lessen.
+De toolbronnen worden wekelijks op zaterdag gecontroleerd; de artikelselectie
+behoudt woensdag en zaterdag. Historische veranderingen blijven bewaard.

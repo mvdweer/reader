@@ -47,4 +47,6 @@ def build():
 
 
 if __name__ == "__main__":
+    from build_tools import build_tools
     build()
+    build_tools()
