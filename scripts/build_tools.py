@@ -14,6 +14,7 @@ KINDS = {"major": "Grote verandering", "navigation": "Menu & bediening", "fix": 
 def navigation(data, current):
     links = [("index.html", "Leesselectie"), ("tools.html", "Minicursussen")]
     links += [(slug + "-updates.html", data[slug]["name"] + " updates") for slug in TOOLS]
+    links.append(("fun.html", "Fun"))
     return ''.join('<a href="' + href + '"' + (' aria-current="page"' if href == current else '') + '>' + escape(label) + '</a>' for href, label in links)
 
 

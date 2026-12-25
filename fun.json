@@ -1,0 +1,37 @@
+{
+  "editions": [
+    {
+      "date": "2026-12-25",
+      "videos": [
+        {
+          "id": "6OhGfgjGTYo",
+          "category": "panda",
+          "title": "Twee kleine panda’s ontdekken de glijbaan",
+          "description": "Jia Panpan en Jia Yueyue buitelen en spelen op hun nieuwe glijbaan.",
+          "source": "Toronto Zoo"
+        },
+        {
+          "id": "n2FpUNx9w-s",
+          "category": "golf-fun",
+          "title": "De grappigste momenten op de PGA TOUR",
+          "description": "Van onverwachte capriolen op de baan tot spelers die elkaar aan het lachen maken.",
+          "source": "PGA TOUR"
+        },
+        {
+          "id": "s-lxbWhtq40",
+          "category": "panda",
+          "title": "Panda’s in de sneeuw",
+          "description": "Bao Li maakt koprollen, springt en klimt terwijl Qing Bao nieuwsgierig toekijkt.",
+          "source": "Smithsonian’s National Zoo"
+        },
+        {
+          "id": "X9mxbN2Tjrk",
+          "category": "golf-shot",
+          "title": "Golfshots die je twee keer wilt zien",
+          "description": "Onwaarschijnlijke hole-outs, bijzondere balvluchten en een flinke portie geluk.",
+          "source": "PGA TOUR"
+        }
+      ]
+    }
+  ]
+}

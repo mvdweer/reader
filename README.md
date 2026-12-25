@@ -13,12 +13,12 @@ python3 -m unittest discover -s scripts -p 'test_*.py' -v
 node scripts/verify_tools.cjs
 ```
 
-De website bestaat uit tien zelfstandige HTML-pagina’s. De leesselectie staat
+De website bestaat uit elf zelfstandige HTML-pagina’s. De leesselectie staat
 op index.html en het overzicht Minicursussen op tools.html. Elke tool heeft een
 cursuspagina en een aparte updatepagina. Twee oudere gezamenlijke update-URL’s
 blijven bereikbaar als verwijzing naar de eigen updatepagina’s.
 De build maakt alle pagina’s uit templates en tools.json/articles.json.
-De publicatie uploadt uitsluitend de tien expliciet toegestane HTML-bestanden.
+De publicatie uploadt uitsluitend de elf expliciet toegestane HTML-bestanden.
 Bouwen of publiceren wijzigt de controledatum niet. Werk `checkedAt` alleen bij
 na inhoudelijke broncontrole. Houd de lokale `reader-site/index.html` ook actueel.
 
@@ -54,7 +54,7 @@ in deze openbare handleiding.
 
 4. Start **Actions → Reader controleren en publiceren → Run workflow** op `main`.
    Controleer het logboek en daarna het doeladres. Het script gebruikt FTPES
-   op poort 21, controleert TLS-certificaten en uploadt alleen de tien gebouwde HTML-pagina’s.
+   op poort 21, controleert TLS-certificaten en uploadt alleen de elf gebouwde HTML-pagina’s.
    Eerst bewijst een tijdelijk controlebestand dat de FTP-map overeenkomt met
    de HTTPS-documentmap. Er worden geen andere websitebestanden verwijderd.
    Na upload moeten de bytes van de publieke homepage overeenkomen.
@@ -92,6 +92,22 @@ De build gebruikt tools-template.html voor cursussen, tool-updates-template.html
 voor updatepagina’s en tools-overview-template.html voor Minicursussen.
 
 Publicatie leest alle uploads terug vóór publieke bestandsnamen wijzigen en
-vergelijkt na afloop alle tien HTTPS-pagina’s. De homepage wordt als laatste
+vergelijkt na afloop alle elf HTTPS-pagina’s. De homepage wordt als laatste
 gepubliceerd. Gegenereerde toolpagina’s hoeven niet afzonderlijk in Git bewaard
 te worden. De bestaande workflow en hostinginstellingen blijven van toepassing.
+
+## Fun
+
+De pagina `fun.html` wordt gebouwd uit `fun-template.html` en `fun.json`.
+Voeg op maandag, woensdag, vrijdag en zondag een nieuwe selectie aan
+`editions` toe (datum in de vorm jjjj-mm-dd); de nieuwste selectie staat
+bovenaan, oudere edities blijven opklapbaar. Selecteer bij voorkeur 3–4
+echte filmpjes over panda’s, golfhumor en opmerkelijke of mooie golfshots.
+Geen animaties, AI-video’s, zoekresultaatlinks of herhaalde video’s.
+Gebruik per video een gecontroleerde openbare YouTube-video-ID (11 tekens),
+de categorie `panda`, `golf-fun` of `golf-shot`, een Nederlandse titel,
+korte omschrijving en de herkomst. Controleer de bron en beschikbaarheid
+vóór publicatie. Bewaar oudere edities en gebruik geen lege edities.
+Video’s worden pas in een externe speler geladen nadat de gebruiker klikt;
+de bronlink blijft als alternatief beschikbaar. De bestaande inhoud en
+updateplanningen van Leesselectie, Minicursussen en toolupdates blijven gelijk.
