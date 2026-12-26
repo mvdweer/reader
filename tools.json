@@ -1,10 +1,10 @@
 {
   "obsidian": {
     "name": "Obsidian",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-26",
     "intro": "Van losse notities naar samenhang. Lees welke veranderingen ertoe doen, vind verplaatste menu’s terug en probeer functies met je eigen aantekeningen.",
     "start": "Wil je meer verbanden leggen? Begin bij les 2. Gebruik je Obsidian intensief, bekijk dan eerst de menuwijzigingen van versie 1.16.",
-    "checkNote": "Gecontroleerd: de openbare desktop- en mobiele release 1.16 van 22 december 2026 en de officiële handleidingen. Bases is een bestaande functie, geen nieuwe introductie in deze editie. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold.",
+    "checkNote": "Gecontroleerd: de openbare desktop- en mobiele release 1.16 van 22 december 2026 en de officiële handleidingen. Bases is een bestaande functie, geen nieuwe introductie in deze editie. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold. Hercontrole 26 december 2026: de officiële changelog leverde geen relevante release op die nieuwer is dan de vorige controle; geen weekoverzicht toegevoegd.",
     "sources": {
       "desktop": {
         "label": "Desktop 1.16 · 22 december 2026",
@@ -504,10 +504,10 @@
   },
   "readwise": {
     "name": "Readwise",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-26",
     "intro": "Meer doen met wat je leest. Ontdek Reader voor je leeswerk en Highlights voor het terughalen van ideeën, met een route naar je eigen notities in Obsidian. Reader bevat de volledige documenten; Highlights verzamelt je markeringen voor herhaling en export.",
     "start": "Lees één artikel in Reader, markeer één belangrijk idee en schrijf er je eigen reactie bij. Dat is het vertrekpunt van les 1 en 2.",
-    "checkNote": "Gecontroleerd: het wekelijkse changelog tot en met 18 december 2026, de grote productupdate van 7 augustus en de documentatie. Het oudere overzicht op readwise.io/changelog bevat niet alle Reader-updates. Books is een aparte uitbreiding. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold.",
+    "checkNote": "Gecontroleerd: het wekelijkse changelog tot en met 18 december 2026, de grote productupdate van 7 augustus en de documentatie. Het oudere overzicht op readwise.io/changelog bevat niet alle Reader-updates. Books is een aparte uitbreiding. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold. Hercontrole 26 december 2026: de officiële changelog en blog leverde geen relevante release op die nieuwer is dan de vorige controle; geen weekoverzicht toegevoegd.",
     "sources": {
       "weekly": {
         "label": "Wekelijks changelog",
@@ -1096,10 +1096,10 @@
   },
   "drafts": {
     "name": "Drafts",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-26",
     "intro": "Vang een gedachte op en beslis daarna wat je ermee doet. Ontdek hoe tags, acties en werkruimtes een bruikbare tussenstap maken voor je schrijfwerk.",
     "start": "Begin met één gedachte en één eenvoudige actie, zoals kopiëren. Werk daarna toe naar een eigen werkruimte of automatisering. Les 1 en 3 vormen samen een korte start.",
-    "checkNote": "Gecontroleerd: de officiële release notes (bovenaan versie 56.0.2) en de gebruikershandleiding. De release notes noemen bij deze versies geen publicatiedatum. Daarom vermelden we de versie en geen verzonnen releasedatum. De controledatum is 24 december 2026. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold.",
+    "checkNote": "Gecontroleerd: de officiële release notes (bovenaan versie 56.0.2) en de gebruikershandleiding. De release notes noemen bij deze versies geen publicatiedatum. Daarom vermelden we de versie en geen verzonnen releasedatum. De controledatum is 24 december 2026. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold. Hercontrole 26 december 2026: de officiële changelog leverde geen relevante release op die nieuwer is dan de vorige controle; geen weekoverzicht toegevoegd.",
     "sources": {
       "releases": {
         "label": "Officiële release notes",
