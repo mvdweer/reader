@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-21T22:33:55+01:00",
-  "checkNote": "De bronnen zijn gecontroleerd. De selectie bevat de recentste gevonden relevante publicaties, aangevuld met achtergrondartikelen.",
+  "checkedAt": "2026-12-26T08:52:03+01:00",
+  "checkNote": "De oorspronkelijke bronnen en publicatiedatums van alle 13 geselecteerde artikelen zijn opnieuw gecontroleerd. Vier nog niet opgenomen decemberpublicaties verbreden de selectie met HU, HvA/Inholland, De Haagse en Fontys. Relevante oudere Zettelkasten-artikelen blijven behouden. Niet alle geraadpleegde bronnen leverden nieuwe, verifieerbare publicaties op.",
   "articles": [
     {
       "id": "vh-bekostiging-20261218",
@@ -109,6 +109,54 @@
       "published": "2026-11-03",
       "type": "Praktijk",
       "language": "en"
+    },
+    {
+      "id": "hu-kritisch-ai-20261211",
+      "category": "ai",
+      "title": "AI-geletterdheid begint vóór de prompt",
+      "originalTitle": "‘Leer studenten niet alleen prompten, maar vooral per situatie bewust kiezen’",
+      "summary": "In dit interview over haar promotieonderzoek benadrukt Josien Boetje dat studenten hun vraag eerst zelf moeten afbakenen en AI-antwoorden daarna kritisch moeten beoordelen. Haar advies aan docenten: bespreek per opdracht welke inzet van AI past en laat studenten hun eigen denkwerk en keuzes toelichten.",
+      "source": "Hogeschool Utrecht",
+      "url": "https://www.hu.nl/nieuws/leer-studenten-niet-alleen-prompten",
+      "published": "2026-12-11",
+      "type": "Onderzoeksinterview",
+      "language": "nl"
+    },
+    {
+      "id": "hva-inclusiescan-20261202",
+      "category": "ai",
+      "title": "AI-inclusiescan als reflectiepartner voor lesmateriaal",
+      "originalTitle": "Nieuwe AI Inclusiescan helpt makers kritisch te kijken naar educatief materiaal",
+      "summary": "HvA, Inholland en ROC van Amsterdam–Flevoland presenteren een scan waarmee makers hun lesmateriaal op zes inclusiethema’s kunnen bekijken. Het hulpmiddel stelt vragen en doet suggesties over onder meer toegankelijkheid, taal en perspectieven. De makers benadrukken dat AI menselijke beoordeling en een divers team niet vervangt.",
+      "source": "HvA / Inholland",
+      "url": "https://www.hva.nl/nieuws/2026/12/nieuwe-ai-inclusiescan-helpt-makers-kritisch-te-kijken-naar-educatief-materiaal",
+      "published": "2026-12-02",
+      "type": "Praktijk",
+      "language": "nl"
+    },
+    {
+      "id": "haagse-socialwork-ai-20261215",
+      "category": "ai",
+      "title": "Social Work en IT-studenten verkennen verantwoord AI-gebruik",
+      "originalTitle": "Minisymposium Social work & AI",
+      "summary": "De Haagse blikt terug op een bijeenkomst over AI in sociaal werk. Studenten Social Work en ADS/AI werkten samen aan praktijkvragen van WIJKZ. In workshops kwamen privacy, menselijk contact en bewuste keuzes aan bod. Dit is een praktijkverslag, geen onderzoek naar de effectiviteit van de toepassingen.",
+      "source": "De Haagse Hogeschool",
+      "url": "https://www.dehaagsehogeschool.nl/minisymposium-social-work-ai",
+      "published": "2026-12-15",
+      "type": "Praktijkverslag",
+      "language": "nl"
+    },
+    {
+      "id": "fontys-jaaroverzicht-20261218",
+      "category": "hbo",
+      "title": "Fontys kijkt terug op een jaar vol AI-vraagstukken",
+      "originalTitle": "Fontys in 2026: AI, Defensie en aandacht voor internationals",
+      "summary": "Het jaaroverzicht van Bron laat zien welke vragen binnen Fontys speelden: van AI-brillen op de campus tot veranderingen bij Journalistiek en Accountancy. De redactie verwijst ook naar discussies over AI-gebruik door studenten en bestuurders. Een journalistieke terugblik op de onderwijspraktijk, naast aandacht voor Defensie en internationale studenten.",
+      "source": "Bron / Fontys",
+      "url": "https://bron.fontys.nl/fontys-in-2026-ai-defensie-en-aandacht-voor-internationals/",
+      "published": "2026-12-18",
+      "type": "Terugblik",
+      "language": "nl"
     }
   ]
 }
