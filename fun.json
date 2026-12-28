@@ -1,6 +1,39 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "videos": [
+        {
+          "id": "84dc7Ev7HXU",
+          "category": "panda",
+          "title": "Panda Yu Ai versus de sneeuwpop",
+          "description": "In de dierentuin van Chongqing neemt Yu Ai het met speelse kungfu-achtige bewegingen op tegen een sneeuwpop, die uiteindelijk omvalt.",
+          "source": "New China TV"
+        },
+        {
+          "id": "suaF-TTiuWE",
+          "category": "golf-shot",
+          "title": "Rory McIlroy slaat 137 meter met een putter",
+          "description": "Tijdens de Optum Golf Channel Games slaat McIlroy de bal met een putter vanaf 150 yards tot op minder dan drie meter van de hole.",
+          "source": "Golf Channel"
+        },
+        {
+          "id": "dfAIPmOsfqg",
+          "category": "panda",
+          "title": "Flirten op z’n panda’s",
+          "description": "Bao Li rolt, rent en wiebelt enthousiast bij het hek zodra Qing Bao hem een bezoekje brengt.",
+          "source": "Smithsonian’s National Zoo"
+        },
+        {
+          "id": "fzILYUaBxmM",
+          "category": "golf-fun",
+          "title": "Een windvlaag steelt de show",
+          "description": "Tijdens de Irish Open waait niet alleen de golfbal van Frédéric Lacroix weg, maar ook de pet van zijn caddie.",
+          "source": "DP World Tour"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "videos": [
         {
