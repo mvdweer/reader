@@ -1,6 +1,39 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "videos": [
+        {
+          "id": "Q18D2-Zqx94",
+          "category": "panda",
+          "title": "Bao Li viert zijn vijfde verjaardag",
+          "description": "Een ijstaart met haaienvin en een enorm nieuw speeltje: Bao Li maakt zijn cadeau open en rolt er enthousiast mee rond.",
+          "source": "Smithsonian’s National Zoo"
+        },
+        {
+          "id": "OmLuvVeL4yg",
+          "category": "golf-fun",
+          "title": "Jon Rahm probeert een absurd lange driver",
+          "description": "Een extra lange golfclub maakt zelfs voor een professionele golfer de afslag tot een bijzondere uitdaging.",
+          "source": "DP World Tour"
+        },
+        {
+          "id": "Ii43T1lrKkk",
+          "category": "panda",
+          "title": "Pandatweeling op buitenavontuur",
+          "description": "Qian Ran ontdekt de schommel en een roltrommel, terwijl haar broertje Qian Yi het klimrek probeert te bedwingen.",
+          "source": "CCTV Video News Agency"
+        },
+        {
+          "id": "119U6z3Vfu4",
+          "category": "golf-shot",
+          "title": "De laatste slag van Bryson DeChambeau in 2026",
+          "description": "DeChambeau sluit zijn jaar op de DP World Tour af met een fraaie chip die rechtstreeks in de hole verdwijnt.",
+          "source": "DP World Tour"
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "videos": [
         {
