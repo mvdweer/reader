@@ -1,6 +1,39 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "videos": [
+        {
+          "id": "JEmW924F--c",
+          "category": "panda",
+          "title": "Xing Qiu verslaapt zijn eigen feestje",
+          "description": "Yi Lan en Xing Qiu krijgen speciale winterse verrassingen op hun verjaardagsfeest in Adelaide Zoo. Xing Qiu slaapt een groot deel van het feest en geniet daarna op zijn eigen tempo.",
+          "source": "Zoos SA"
+        },
+        {
+          "id": "YKOj0yy_4z4",
+          "category": "golf-shot",
+          "title": "Wyndham Clark heeft geluk bij de afslag",
+          "description": "In Zuid-Afrika krijgt Wyndham Clark na zijn afslag een onverwacht gunstige wending. De DP World Tour noemt het mogelijk de gelukkigste drive van 2026.",
+          "source": "DP World Tour"
+        },
+        {
+          "id": "EkzQhVY8j8o",
+          "category": "panda",
+          "title": "Pandakleintje Rio speelt met zijn moeder",
+          "description": "Bij zijn eerste publieke optreden in de Indonesische dierentuin van Cisarua speelt Rio met moeder Hu Chun, terwijl bezoekers toekijken.",
+          "source": "AP Archive"
+        },
+        {
+          "id": "apWZi382cVY",
+          "category": "golf-shot",
+          "title": "Kristoffer Reitan mist de hole op een haar na",
+          "description": "Bij de Nedbank Golf Challenge komt Reitan met een fraaie approachslag op slechts enkele centimeters van de hole.",
+          "source": "DP World Tour"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "videos": [
         {
