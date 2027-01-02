@@ -25,11 +25,13 @@ for(const slug of Object.keys(data)){
  const t=setup(slug);
  assert.equal(t.updates.length,0);
  const u=setup(slug,new Map(),false,'updates');
- assert.equal(u.updates.filter(item=>!item.hidden).length,data[slug].updates.length);
+ const expectedUpdates=[...data[slug].updates,...(data[slug].weeklyUpdates??[]).flatMap(edition=>edition.updates)];
+ assert.equal(u.updates.length,expectedUpdates.length);
+ assert.equal(u.updates.filter(item=>!item.hidden).length,expectedUpdates.length);
  for(const filter of u.filters){
   filter.events.click();
   const kind=filter.dataset.filter;
-  assert.equal(u.updates.filter(item=>!item.hidden).length,data[slug].updates.filter(item=>kind==='all'||item.kind===kind).length);
+  assert.equal(u.updates.filter(item=>!item.hidden).length,expectedUpdates.filter(item=>kind==='all'||item.kind===kind).length);
   assert.equal(filter.attrs['aria-pressed'],'true');
  }
  t.boxes[0].checked=true;t.boxes[0].events.change();

@@ -1,10 +1,10 @@
 {
   "obsidian": {
     "name": "Obsidian",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2027-01-02",
     "intro": "Van losse notities naar samenhang. Lees welke veranderingen ertoe doen, vind verplaatste menu’s terug en probeer functies met je eigen aantekeningen.",
     "start": "Wil je meer verbanden leggen? Begin bij les 2. Gebruik je Obsidian intensief, bekijk dan eerst de menuwijzigingen van versie 1.16.",
-    "checkNote": "Gecontroleerd: de openbare desktop- en mobiele release 1.16 van 22 december 2026 en de officiële handleidingen. Bases is een bestaande functie, geen nieuwe introductie in deze editie. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold. Hercontrole 26 december 2026: de officiële changelog leverde geen relevante release op die nieuwer is dan de vorige controle; geen weekoverzicht toegevoegd.",
+    "checkNote": "Officiële changelog gecontroleerd op 2 januari 2027: 1.16.3 voor desktop en mobiel van 31 december 2026 is early access voor Catalyst. De bestaande publieke 1.16-overzichten en minicursus blijven ongewijzigd.",
     "sources": {
       "desktop": {
         "label": "Desktop 1.16 · 22 december 2026",
@@ -73,6 +73,14 @@
       "v114": {
         "label": "1.14 · oktober 2026",
         "url": "https://obsidian.md/changelog/2026-10-05-desktop-v1.14.4/"
+      },
+      "desktop-1163-20261231": {
+        "label": "Desktop 1.16.3 · early access · 31 december 2026",
+        "url": "https://obsidian.md/changelog/2026-12-31-desktop-v1.16.3/"
+      },
+      "mobile-1163-20261231": {
+        "label": "Mobiel 1.16.3 · early access · 31 december 2026",
+        "url": "https://obsidian.md/changelog/2026-12-31-mobile-v1.16.3/"
       }
     },
     "updates": [
@@ -500,14 +508,55 @@
     ],
     "coverageStart": "2023-12-24",
     "coverageEnd": "2026-12-24",
-    "weeklyUpdates": []
+    "weeklyUpdates": [
+      {
+        "id": "2026-W53",
+        "date": "2027-01-02",
+        "updates": [
+          {
+            "kind": "navigation",
+            "version": "1.16.3 · mobiel · Catalyst early access",
+            "date": "2026-12-31",
+            "title": "Werkbalk per tekstsoort instellen",
+            "text": "Via Settings → Interface → Editor toolbar kies je opdrachten voor onder meer alinea’s, lijsten en tabellen. Deze testversie vraagt Catalyst-toegang.",
+            "action": "Gebruik je early access, zet dan je meestgebruikte schrijfopdrachten bij de passende tekstsoort.",
+            "sources": [
+              "mobile-1163-20261231"
+            ]
+          },
+          {
+            "kind": "navigation",
+            "version": "1.16.3 · mobiel · Catalyst early access",
+            "date": "2026-12-31",
+            "title": "Bestandsinformatie direct bekijken",
+            "text": "Show info in het bestands- of mapmenu toont onder meer pad, datums en omvang. Bij notities zie je ook woordaantallen en properties.",
+            "action": "Controleer hiermee de locatie en kenmerken van een bronnotitie.",
+            "sources": [
+              "mobile-1163-20261231"
+            ]
+          },
+          {
+            "kind": "fix",
+            "version": "1.16.3 · desktop en mobiel · Catalyst early access",
+            "date": "2026-12-31",
+            "title": "Betrouwbaarder openen en bewerken",
+            "text": "Desktop herstelt fouten bij ingeklapte koppen en lijsten en in Live Preview. Mobiel opent weer op iOS vóór 16.4; op Android werken interne links vanuit geselecteerde tekst beter.",
+            "action": "Alleen relevant bij deelname aan early access; dit is geen algemene publieke release.",
+            "sources": [
+              "desktop-1163-20261231",
+              "mobile-1163-20261231"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "readwise": {
     "name": "Readwise",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2027-01-02",
     "intro": "Meer doen met wat je leest. Ontdek Reader voor je leeswerk en Highlights voor het terughalen van ideeën, met een route naar je eigen notities in Obsidian. Reader bevat de volledige documenten; Highlights verzamelt je markeringen voor herhaling en export.",
     "start": "Lees één artikel in Reader, markeer één belangrijk idee en schrijf er je eigen reactie bij. Dat is het vertrekpunt van les 1 en 2.",
-    "checkNote": "Gecontroleerd: het wekelijkse changelog tot en met 18 december 2026, de grote productupdate van 7 augustus en de documentatie. Het oudere overzicht op readwise.io/changelog bevat niet alle Reader-updates. Books is een aparte uitbreiding. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold. Hercontrole 26 december 2026: de officiële changelog en blog leverde geen relevante release op die nieuwer is dan de vorige controle; geen weekoverzicht toegevoegd.",
+    "checkNote": "Officiële changelog en blog gecontroleerd op 2 januari 2027. Nieuwe relevante wijzigingen uit het changelog van 25 december 2026 zijn opgenomen in het weekoverzicht. Reader, Highlights en Books worden onderscheiden; vaste overzichten en minicursus blijven ongewijzigd.",
     "sources": {
       "weekly": {
         "label": "Wekelijks changelog",
@@ -576,6 +625,10 @@
       "dec25": {
         "label": "Update #13 · december 2025",
         "url": "https://blog.readwise.io/update-dec2025/"
+      },
+      "changelog-20261225": {
+        "label": "Officieel changelog · 25 december 2026",
+        "url": "https://docs.readwise.io/changelog"
       }
     },
     "updates": [
@@ -1092,14 +1145,65 @@
     ],
     "coverageStart": "2023-12-24",
     "coverageEnd": "2026-12-24",
-    "weeklyUpdates": []
+    "weeklyUpdates": [
+      {
+        "id": "2026-W53",
+        "date": "2027-01-02",
+        "updates": [
+          {
+            "kind": "major",
+            "version": "Reader · web",
+            "date": "2026-12-25",
+            "title": "Notities inspreken tijdens het lezen",
+            "text": "De microfoon in een document- of markeringsnotitie zet spraak om in tekst. Voorlezen pauzeert tijdens het dicteren en hervat daarna.",
+            "action": "Klik op de microfoon of gebruik Cmd/Ctrl+Shift+M in de notitie.",
+            "sources": [
+              "changelog-20261225"
+            ]
+          },
+          {
+            "kind": "navigation",
+            "version": "Highlights · nieuw webontwerp",
+            "date": "2026-12-25",
+            "title": "Exportinstellingen binnen het nieuwe ontwerp",
+            "text": "Exporttemplates aanpassen, boeken kiezen en export starten kan nu zonder terug te gaan naar het oude webontwerp.",
+            "action": "Controleer je bestaande Obsidian-export en template op de vernieuwde instellingenpagina.",
+            "sources": [
+              "changelog-20261225"
+            ]
+          },
+          {
+            "kind": "fix",
+            "version": "Reader · PDF Clean View",
+            "date": "2026-12-25",
+            "title": "PDF’s sneller naar leesbare tekst",
+            "text": "De conversie gebruikt de tekst in de PDF. Nieuwe imports zouden sneller gereed zijn, met beter behouden voetnoten, tabellen en formules.",
+            "action": "Vergelijk een nieuwe PDF-import met het origineel voordat je passages verwerkt.",
+            "sources": [
+              "changelog-20261225"
+            ]
+          },
+          {
+            "kind": "fix",
+            "version": "Reader en Books · iOS",
+            "date": "2026-12-25",
+            "title": "Rustiger markeren in gepagineerde boeken",
+            "text": "Reparaties voorkomen vastlopende paginaovergangen en verspringende selecties bij markeren op iPhone en iPad.",
+            "action": "Probeer een korte markering in je gebruikelijke leesweergave.",
+            "sources": [
+              "changelog-20261225"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "drafts": {
     "name": "Drafts",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2027-01-02",
     "intro": "Vang een gedachte op en beslis daarna wat je ermee doet. Ontdek hoe tags, acties en werkruimtes een bruikbare tussenstap maken voor je schrijfwerk.",
     "start": "Begin met één gedachte en één eenvoudige actie, zoals kopiëren. Werk daarna toe naar een eigen werkruimte of automatisering. Les 1 en 3 vormen samen een korte start.",
-    "checkNote": "Gecontroleerd: de officiële release notes (bovenaan versie 56.0.2) en de gebruikershandleiding. De release notes noemen bij deze versies geen publicatiedatum. Daarom vermelden we de versie en geen verzonnen releasedatum. De controledatum is 24 december 2026. De terugblik selecteert de belangrijkste gebruiksveranderingen binnen 24 december 2023–24 december 2026; kleine reparaties zijn gebundeld. Een blogdatum is de datum van de productupdate, niet noodzakelijk de dag waarop elke functie afzonderlijk werd uitgerold. Hercontrole 26 december 2026: de officiële changelog leverde geen relevante release op die nieuwer is dan de vorige controle; geen weekoverzicht toegevoegd.",
+    "checkNote": "Officiële release notes gecontroleerd op 2 januari 2027. Versie 56.0.2 staat nog bovenaan en is al opgenomen; geen nieuw weekoverzicht toegevoegd. De bron vermeldt bij deze versie geen releasedatum.",
     "sources": {
       "releases": {
         "label": "Officiële release notes",
